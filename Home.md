@@ -1,6 +1,8 @@
 # EN
 
-## How to use PAC file
+## How to use PAC file.
+
+<br>
 
 ### ShadowSocks:
 
@@ -18,7 +20,7 @@ It works.
 
 <br>
 <br>
-
+<br>
 
 ### FireFox (slowly):
 
@@ -30,14 +32,10 @@ Need installed local proxy (127.0.0.1 port 1080).
 
 ![Screenshot2](https://github.com/onminonA/proxy.pac/assets/162370565/65802983-ef19-43d6-801c-9f7b9457ca98)
 
+<br>
+
 It works. 
 
 >The initial download PAC file (launching the browser)/forced update of the PAC file can **temporarily disrupt the availability of all sites in the browser for up to few minutes** (due to the large amount of data).
 
 <br>
-
----
-
-<br>
-<br>
-
