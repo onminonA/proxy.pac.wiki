@@ -16,8 +16,6 @@
 
 Это работает.
 
----
-
 <br>
 <br>
 <br>
@@ -39,7 +37,9 @@
 >Первичная загрузка PAC-файла (запуск браузера)/принудительное обновление PAC-файла может **временно нарушить доступность всех сайтов в браузере до нескольких минут** (из-за большого объёма данных).
 
 <br>
-<br>
+
+---
+
 <br>
 <br>
 <br>
@@ -64,8 +64,6 @@ In tray click right button mouse on ShadowSocks -> **"PAC"** -> choose **"Edit O
 
 It works.
 
----
-
 <br>
 <br>
 <br>
@@ -85,5 +83,9 @@ Need installed local proxy (127.0.0.1 port 1080).
 It works. 
 
 >The initial download PAC file (launching the browser)/forced update of the PAC file can **temporarily disrupt the availability of all sites in the browser for up to few minutes** (due to the large amount of data).
+
+<br>
+
+---
 
 <br>
