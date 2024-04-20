@@ -10,13 +10,19 @@
 
 ![Снимок экрана](https://github.com/onminonA/proxy.pac/assets/162370565/999fe3aa-c014-4373-83a0-f93bfb1b7302)
 
+<br>
+
 * В трее нажать правой кнопкой мыши на Shadowsocks -> **"Сценарий настройки (PAC)"** -> выбрать **"Редактировать URL удаленного PAC..."** -> вставить URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac -> **"OK"**.
 
 ![Снимок экрана1](https://github.com/onminonA/proxy.pac/assets/162370565/a562a1e0-e5c6-4547-8338-fadd8fb43a80)
 
+<br>
+
 * В трее нажать правой кнопкой мыши на Shadowsocks -> **"Системный прокси-сервер"** -> выбрать **"Сценарий настройки (PAC)"**.
 
 ![Снимок экрана3](https://github.com/onminonA/proxy.pac/assets/162370565/7931da15-5a62-4ca7-a8da-abfb6248bd0d)
+
+<br>
 
 Это работает.
 
@@ -62,13 +68,19 @@
 
 ![Screenshot](https://github.com/onminonA/proxy.pac/assets/162370565/33a0abf9-8dd8-4b2f-b207-22b0fb512fc5)
 
+<br>
+
 * In tray click right button mouse on Shadowsocks -> **"PAC"** -> choose **"Edit Online PAC URL..."** -> paste URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac -> **"OK"**.
 
 ![Screenshot1](https://github.com/onminonA/proxy.pac/assets/162370565/fe709d41-125c-4661-ae55-24249789b8d3)
 
+<br>
+
 * In tray click right button mouse on Shadowsocks -> **"System Proxy"** -> choose **"PAC"**.
 
 ![Screenshot3](https://github.com/onminonA/proxy.pac/assets/162370565/66a697c9-4451-460d-899e-b5093c7540b4)
+
+<br>
 
 It works.
 
