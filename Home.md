@@ -6,13 +6,17 @@
 
 ### Shadowsocks:
 
-В трее нажать правой кнопкой мыши на Shadowsocks -> **"Сценарий настройки (PAC)"** -> выбрать **"Удаленный PAC"**.
+* В трее нажать правой кнопкой мыши на Shadowsocks -> **"Сценарий настройки (PAC)"** -> выбрать **"Удаленный PAC"**.
 
-![Снимок экрана](https://github.com/onminonA/proxy.pac/assets/162370565/3d9e7978-df72-4ddf-8f42-c578188b6acc)
+![Снимок экрана](https://github.com/onminonA/proxy.pac/assets/162370565/999fe3aa-c014-4373-83a0-f93bfb1b7302)
 
-В трее нажать правой кнопкой мыши на Shadowsocks -> **"Сценарий настройки (PAC)"** -> выбрать **"Редактировать URL удаленного PAC..."** -> вставить URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac -> **"Ok"**
+* В трее нажать правой кнопкой мыши на Shadowsocks -> **"Сценарий настройки (PAC)"** -> выбрать **"Редактировать URL удаленного PAC..."** -> вставить URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac -> **"OK"**.
 
 ![Снимок экрана1](https://github.com/onminonA/proxy.pac/assets/162370565/a562a1e0-e5c6-4547-8338-fadd8fb43a80)
+
+* В трее нажать правой кнопкой мыши на Shadowsocks -> **"Системный прокси-сервер"** -> выбрать **"Сценарий настройки (PAC)"**.
+
+![Снимок экрана3](https://github.com/onminonA/proxy.pac/assets/162370565/7931da15-5a62-4ca7-a8da-abfb6248bd0d)
 
 Это работает.
 
@@ -24,7 +28,7 @@
 
 Должен быть установлен локальный прокcи (127.0.0.1 порт 1080).
 
-**"Настройки"** -> **"Основные"** -> прокрутить вниз до **"Настройки сети"** -> **"Настроить"** -> выбрать параметр **"URL автоматической настройки прокси"** -> вставить URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac -> **"Ok"**
+* **"Настройки"** -> **"Основные"** -> прокрутить вниз до **"Настройки сети"** -> **"Настроить"** -> выбрать параметр **"URL автоматической настройки прокси"** -> вставить URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac -> **"OK"**.
 
 <br>
 
@@ -54,13 +58,17 @@
 
 ### Shadowsocks:
 
-In tray click right button mouse on Shadowsocks -> **"PAC"** -> choose **"Online PAC"**.
+* In tray click right button mouse on Shadowsocks -> **"PAC"** -> choose **"Online PAC"**.
 
-![Screenshot](https://github.com/onminonA/proxy.pac/assets/162370565/fab17e1c-4788-4b69-832c-b9373aeab768)
+![Screenshot](https://github.com/onminonA/proxy.pac/assets/162370565/33a0abf9-8dd8-4b2f-b207-22b0fb512fc5)
 
-In tray click right button mouse on Shadowsocks -> **"PAC"** -> choose **"Edit Online PAC URL..."** -> paste URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac -> **"Ok"**
+* In tray click right button mouse on Shadowsocks -> **"PAC"** -> choose **"Edit Online PAC URL..."** -> paste URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac -> **"OK"**.
 
 ![Screenshot1](https://github.com/onminonA/proxy.pac/assets/162370565/fe709d41-125c-4661-ae55-24249789b8d3)
+
+* In tray click right button mouse on Shadowsocks -> **"System Proxy"** -> choose **"PAC"**.
+
+![Screenshot3](https://github.com/onminonA/proxy.pac/assets/162370565/66a697c9-4451-460d-899e-b5093c7540b4)
 
 It works.
 
@@ -72,7 +80,7 @@ It works.
 
 Need installed local proxy (127.0.0.1 port 1080).
 
-**"Settings"** -> **"General"** -> scroll down to **"Network Settings"** -> **"Settings"** -> choose a parameter **"Automatic proxy configuration URL"** -> paste URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac -> **"Ok"**
+* **"Settings"** -> **"General"** -> scroll down to **"Network Settings"** -> **"Settings"** -> choose a parameter **"Automatic proxy configuration URL"** -> paste URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac -> **"OK"**.
 
 <br>
 
