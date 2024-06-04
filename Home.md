@@ -30,7 +30,7 @@
 <br>
 <br>
 
-### Firefox (медленный способ):
+### Firefox:
 
 Должен быть установлен локальный прокcи (127.0.0.1 порт 1080).
 
@@ -88,7 +88,7 @@ It works.
 <br>
 <br>
 
-### Firefox (slowly method):
+### Firefox:
 
 Need installed local proxy (127.0.0.1 port 1080).
 
