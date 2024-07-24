@@ -44,7 +44,7 @@
 
 Это работает. 
 
->Первичная загрузка PAC-файла (запуск браузера)/принудительное обновление PAC-файла **может временно нарушить доступность всех сайтов в браузере до нескольких минут** (из-за большого объёма данных).
+>Запуск браузера, первичная загрузка/принудительное обновление PAC-файла, может **временно нарушить доступность всех сайтов в браузере до нескольких минут** (из-за большого объёма данных).
 
 <br>
 
@@ -102,7 +102,7 @@ Need installed local proxy (127.0.0.1 port 1080).
 
 It works. 
 
->The initial download PAC file (launching the browser)/forced update of the PAC file **can temporarily disrupt the availability of all sites in the browser for up to few minutes** (due to the large amount of data).
+>Launching the browser, the initial download/forced update of the PAC file can **temporarily disrupt the availability of all sites in the browser for up to few minutes** (due to the large amount of data).
 
 <br>
 
