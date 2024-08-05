@@ -42,7 +42,7 @@
 
 <br>
 
-Это работает. 
+Это работает.
 
 >Запуск браузера, первичная загрузка/принудительное обновление PAC-файла, может **временно нарушить доступность всех сайтов в браузере до нескольких минут** (из-за большого объёма данных).
 
@@ -52,7 +52,7 @@
 
 ### Системный прокси Windows:
 Должен быть установлен локальный прокcи (127.0.0.1 порт 1080).
-> Разделение трафика по каналам применяется для всей системы и установленных программ (если в настройках программ не указан иной прокси):
+> Маршрутизация трафика по каналам применяется для всей системы и установленных программ (если в настройках программ не указан иной прокси):
 
 * **"Параметры"** -> **"Сеть и Интернет"** -> **"Прокси-сервер"** -> _**включить**_ параметр **"Использовать сценарий настройки"** -> в поле **"Адрес сценария"** вставить URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac -> **"Сохранить"**. 
 
@@ -118,9 +118,27 @@ Need installed local proxy (127.0.0.1 port 1080).
 
 <br>
 
-It works. 
+It works.
 
 >Launching the browser, the initial download/forced update of the PAC file can **temporarily disrupt the availability of all sites in the browser for up to few minutes** (due to the large amount of data).
+
+<br>
+<br>
+<br>
+
+### System Proxy Windows:
+Need installed local proxy (127.0.0.1 port 1080).
+> Routing traffic by channels is used for the entire system and installed applications (unless another proxy is specified in the application settings):
+
+* **"Settings"** -> **"Network & Internet"** -> **"Proxy"** -> **"Use setup script"** parameter _**On**_ -> to the line **"Script address"** paste URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac -> **"Save"**. 
+
+<br>
+
+![MS_System_Proxy2](https://github.com/user-attachments/assets/2e3399af-2e07-40a4-bb26-19fb3f848d69)
+
+<br>
+
+It works.
 
 <br>
 
