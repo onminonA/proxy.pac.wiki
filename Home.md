@@ -1,4 +1,4 @@
-# RU
+# RU - [EN](https://github.com/onminonA/proxy.pac/wiki/Home/#en---ru)
 
 ## Как использовать PAC-файл.
 
@@ -74,7 +74,7 @@
 
 
 
-# EN
+# EN - [RU](https://github.com/onminonA/proxy.pac/wiki/Home/#ru---en)
 
 ## How to use PAC file.
 
