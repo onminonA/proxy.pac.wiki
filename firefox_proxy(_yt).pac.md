@@ -24,6 +24,7 @@ discord.gg
 discord.media
 discordapp.com
 discordapp.net
+discordcdn.com
 ```
 
 <br>
@@ -55,4 +56,5 @@ discord.gg
 discord.media
 discordapp.com
 discordapp.net
+discordcdn.com
 ```
