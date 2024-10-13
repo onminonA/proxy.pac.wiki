@@ -1,4 +1,4 @@
-### RU - [EN](https://github.com/onminonA/proxy.pac/wiki/firefox_proxy%28_yt%29.pac#ru---en)
+### RU - [EN](https://github.com/onminonA/proxy.pac/wiki/firefox_proxy%28_yt%29.pac#en---ru)
 
 Хосты добавленные в PAC-файл для Firefox-based, помимо данных из выгрузки дампа РКН:
 
