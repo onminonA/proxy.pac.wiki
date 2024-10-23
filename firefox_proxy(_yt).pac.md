@@ -26,6 +26,7 @@ discordapp.com
 discordapp.net
 discordcdn.com
 conversations.im
+download.nvidia.com
 ```
 
 <br>
@@ -59,4 +60,5 @@ discordapp.com
 discordapp.net
 discordcdn.com
 conversations.im
+download.nvidia.com
 ```
