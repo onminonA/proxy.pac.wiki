@@ -26,6 +26,7 @@ discordapp.com
 discordapp.net
 discordcdn.com
 conversations.im
+intel.com
 ```
 
 <br>
@@ -59,4 +60,5 @@ discordapp.com
 discordapp.net
 discordcdn.com
 conversations.im
+intel.com
 ```
