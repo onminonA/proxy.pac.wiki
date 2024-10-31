@@ -34,17 +34,17 @@
 
 Должен быть установлен локальный прокcи (127.0.0.1 порт 1080).
 
-* **"Настройки"** -> **"Основные"** -> прокрутить вниз до **"Настройки сети"** -> **"Настроить"** -> выбрать параметр **"URL автоматической настройки прокси"** -> вставить URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac -> **"OK"**.
+* **"Настройки"** -> **"Основные"** -> прокрутить вниз до **"Настройки сети"** -> **"Настроить"** -> выбрать параметр **"URL автоматической настройки прокси"** -> вставить URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/firefox_proxy.pac -> **"OK"**.
 
 <br>
 
-![Firefox](https://github.com/onminonA/proxy.pac/assets/162370565/35d175be-4ba9-4c5e-ad7a-b1b472ccd505)
+![Firefox1](https://github.com/user-attachments/assets/e76bfef1-71e0-4af7-b8e6-b58d74f6f2aa)
 
 <br>
 
 Это работает.
 
->Запуск браузера, первичная загрузка/принудительное обновление PAC-файла, может **временно нарушить доступность всех сайтов в браузере до нескольких минут** (из-за большого объёма данных).
+>Запуск браузера, первичная загрузка/принудительное обновление PAC-файла, в редких случаях может **временно нарушить доступность всех сайтов в браузере до нескольких минут** (из-за большого объёма данных).
 
 <br>
 <br>
@@ -110,17 +110,17 @@ It works.
 
 Need installed local proxy (127.0.0.1 port 1080).
 
-* **"Settings"** -> **"General"** -> scroll down to **"Network Settings"** -> **"Settings"** -> choose a parameter **"Automatic proxy configuration URL"** -> paste URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac -> **"OK"**.
+* **"Settings"** -> **"General"** -> scroll down to **"Network Settings"** -> **"Settings"** -> choose a parameter **"Automatic proxy configuration URL"** -> paste URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/firefox_proxy.pac -> **"OK"**.
 
 <br>
 
-![Firefox2](https://github.com/onminonA/proxy.pac/assets/162370565/65802983-ef19-43d6-801c-9f7b9457ca98)
+![Firefox2](https://github.com/user-attachments/assets/d92e0ae2-83a3-44ed-b441-cbf4a738f08d)
 
 <br>
 
 It works.
 
->Launching the browser, the initial download/forced update of the PAC file can **temporarily disrupt the availability of all sites in the browser for up to few minutes** (due to the large amount of data).
+>Launching the browser, the initial download/forced update of the PAC file, in rare cases can **temporarily disrupt the availability of all sites in the browser for up to few minutes** (due to the large amount of data).
 
 <br>
 <br>
