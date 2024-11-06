@@ -29,7 +29,6 @@ conversations.im
 intel.com
 intel.ru
 dell.com
-dtf.ru
 nnmstatic.win
 cloudflare-dns.com
 cloudflare-ech.com
@@ -41,7 +40,6 @@ dns.quad9.net
 doh.opendns.com
 freedns.controld.com
 one.one.one.one
-globalcheck.net
 ```
 
 <br>
@@ -78,7 +76,6 @@ conversations.im
 intel.com
 intel.ru
 dell.com
-dtf.ru
 nnmstatic.win
 cloudflare-dns.com
 cloudflare-ech.com
@@ -90,5 +87,4 @@ dns.quad9.net
 doh.opendns.com
 freedns.controld.com
 one.one.one.one
-globalcheck.net
 ```
