@@ -29,6 +29,18 @@ conversations.im
 intel.com
 intel.ru
 dell.com
+dtf.ru
+nnmstatic.win
+cloudflare-dns.com
+cloudflare-ech.com
+dns.cloudflare.com
+dns.controld.com
+dns.google
+dns.opendns.com
+dns.quad9.net
+doh.opendns.com
+freedns.controld.com
+one.one.one.one
 ```
 
 <br>
@@ -65,4 +77,16 @@ conversations.im
 intel.com
 intel.ru
 dell.com
+dtf.ru
+nnmstatic.win
+cloudflare-dns.com
+cloudflare-ech.com
+dns.cloudflare.com
+dns.controld.com
+dns.google
+dns.opendns.com
+dns.quad9.net
+doh.opendns.com
+freedns.controld.com
+one.one.one.one
 ```
