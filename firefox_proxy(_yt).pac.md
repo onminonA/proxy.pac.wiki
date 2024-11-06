@@ -41,6 +41,7 @@ dns.quad9.net
 doh.opendns.com
 freedns.controld.com
 one.one.one.one
+globalcheck.net
 ```
 
 <br>
@@ -89,4 +90,5 @@ dns.quad9.net
 doh.opendns.com
 freedns.controld.com
 one.one.one.one
+globalcheck.net
 ```
