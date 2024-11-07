@@ -40,6 +40,8 @@ dns.quad9.net
 doh.opendns.com
 freedns.controld.com
 one.one.one.one
+nextcloud.com
+collaboraonline.com
 ```
 
 <br>
@@ -87,4 +89,6 @@ dns.quad9.net
 doh.opendns.com
 freedns.controld.com
 one.one.one.one
+nextcloud.com
+collaboraonline.com
 ```
