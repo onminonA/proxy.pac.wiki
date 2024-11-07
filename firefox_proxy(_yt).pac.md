@@ -42,6 +42,7 @@ freedns.controld.com
 one.one.one.one
 nextcloud.com
 collaboraonline.com
+collaboraoffice.com
 ```
 
 <br>
@@ -91,4 +92,5 @@ freedns.controld.com
 one.one.one.one
 nextcloud.com
 collaboraonline.com
+collaboraoffice.com
 ```
