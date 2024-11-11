@@ -1,6 +1,6 @@
 ### RU - [EN](https://github.com/onminonA/proxy.pac/wiki/firefox_proxy%28_yt%29.pac#en---ru)
 
-Хосты добавленные в PAC-файл для Firefox-based, помимо данных из выгрузки дампа РКН:
+Хосты добавленные в PAC-файл, помимо данных из выгрузки дампа РКН:
 
 * в include-hosts добавлены домены:
 
@@ -56,7 +56,7 @@ open-meteo.com
 
 ### EN - [RU](https://github.com/onminonA/proxy.pac/wiki/firefox_proxy%28_yt%29.pac#ru---en)
 
-Hosts added to the PAC file for Firefox-based, in addition to the data from the RKN dump upload:
+Hosts added to the PAC file, in addition to the data from the RKN dump upload:
 
 * в include-hosts added domains:
 
