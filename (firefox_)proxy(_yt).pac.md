@@ -1,4 +1,4 @@
-### RU - [EN](https://github.com/onminonA/proxy.pac/wiki/firefox_proxy%28_yt%29.pac#en---ru)
+### RU - [EN](https://github.com/onminonA/proxy.pac/wiki/(firefox_)proxy(_yt).pac#en---ru)
 
 Хосты добавленные в PAC-файл, помимо данных из выгрузки дампа РКН:
 
@@ -54,7 +54,7 @@ open-meteo.com
 <br>
 <br>
 
-### EN - [RU](https://github.com/onminonA/proxy.pac/wiki/firefox_proxy%28_yt%29.pac#ru---en)
+### EN - [RU](https://github.com/onminonA/proxy.pac/wiki/(firefox_)proxy(_yt).pac#ru---en)
 
 Hosts added to the PAC file, in addition to the data from the RKN dump upload:
 
