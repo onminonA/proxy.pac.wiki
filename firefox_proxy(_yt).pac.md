@@ -43,6 +43,9 @@ one.one.one.one
 nextcloud.com
 collaboraonline.com
 collaboraoffice.com
+nel.cloudflare.com
+shadowmere.xyz
+nslookup.io
 ```
 
 <br>
@@ -93,4 +96,7 @@ one.one.one.one
 nextcloud.com
 collaboraonline.com
 collaboraoffice.com
+nel.cloudflare.com
+shadowmere.xyz
+nslookup.io
 ```
