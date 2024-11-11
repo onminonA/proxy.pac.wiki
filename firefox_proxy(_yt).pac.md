@@ -46,6 +46,9 @@ collaboraoffice.com
 nel.cloudflare.com
 shadowmere.xyz
 nslookup.io
+openstreetmap.org
+globalcheck.net
+open-meteo.com
 ```
 
 <br>
@@ -99,4 +102,7 @@ collaboraoffice.com
 nel.cloudflare.com
 shadowmere.xyz
 nslookup.io
+openstreetmap.org
+globalcheck.net
+open-meteo.com
 ```
