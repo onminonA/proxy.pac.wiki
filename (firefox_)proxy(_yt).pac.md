@@ -49,6 +49,10 @@ nslookup.io
 openstreetmap.org
 globalcheck.net
 open-meteo.com
+freefilesync.org
+static.rutracker.cc
+data.microsoft.com
+download.prss.microsoft.com
 ```
 
 <br>
@@ -105,4 +109,8 @@ nslookup.io
 openstreetmap.org
 globalcheck.net
 open-meteo.com
+freefilesync.org
+static.rutracker.cc
+data.microsoft.com
+download.prss.microsoft.com
 ```
