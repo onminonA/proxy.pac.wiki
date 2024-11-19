@@ -50,7 +50,7 @@ openstreetmap.org
 globalcheck.net
 open-meteo.com
 freefilesync.org
-static.rutracker.cc
+rutracker.cc
 data.microsoft.com
 download.prss.microsoft.com
 ```
@@ -110,7 +110,7 @@ openstreetmap.org
 globalcheck.net
 open-meteo.com
 freefilesync.org
-static.rutracker.cc
+rutracker.cc
 data.microsoft.com
 download.prss.microsoft.com
 ```
