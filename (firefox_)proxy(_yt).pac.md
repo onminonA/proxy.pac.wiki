@@ -53,6 +53,7 @@ freefilesync.org
 rutracker.cc
 data.microsoft.com
 download.prss.microsoft.com
+tria.ge
 ```
 
 <br>
@@ -113,4 +114,5 @@ freefilesync.org
 rutracker.cc
 data.microsoft.com
 download.prss.microsoft.com
+tria.ge
 ```
