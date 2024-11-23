@@ -54,6 +54,7 @@ rutracker.cc
 data.microsoft.com
 download.prss.microsoft.com
 tria.ge
+hybrid-analysis.com
 ```
 
 <br>
@@ -115,4 +116,5 @@ rutracker.cc
 data.microsoft.com
 download.prss.microsoft.com
 tria.ge
+hybrid-analysis.com
 ```
