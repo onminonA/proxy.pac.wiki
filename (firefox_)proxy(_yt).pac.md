@@ -55,6 +55,7 @@ data.microsoft.com
 download.prss.microsoft.com
 tria.ge
 hybrid-analysis.com
+nnm-club.ws
 ```
 
 <br>
@@ -117,4 +118,5 @@ data.microsoft.com
 download.prss.microsoft.com
 tria.ge
 hybrid-analysis.com
+nnm-club.ws
 ```
