@@ -56,6 +56,7 @@ download.prss.microsoft.com
 tria.ge
 hybrid-analysis.com
 nnm-club.ws
+applecensorship.com
 ```
 
 <br>
@@ -119,4 +120,5 @@ download.prss.microsoft.com
 tria.ge
 hybrid-analysis.com
 nnm-club.ws
+applecensorship.com
 ```
