@@ -57,7 +57,6 @@ tria.ge
 hybrid-analysis.com
 nnm-club.ws
 applecensorship.com
-viber.com
 ```
 
 <br>
@@ -122,5 +121,4 @@ tria.ge
 hybrid-analysis.com
 nnm-club.ws
 applecensorship.com
-viber.com
 ```
