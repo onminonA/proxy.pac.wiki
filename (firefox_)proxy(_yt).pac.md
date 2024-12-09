@@ -11,6 +11,7 @@ applecensorship.com
 arkoselabs.com
 azureedge.net
 bingapis.com
+broadcom.com
 chatgpt.com
 citrix.com
 cloudflare-dns.com
@@ -55,9 +56,12 @@ one.one.one.one
 open-meteo.com
 openai.com
 openstreetmap.org
+proxyscrape.com
+rsc.cdn77.org
 rutracker.cc
 shadowmere.xyz
 tria.ge
+video.sibnet.ru
 ```
 
 <br>
@@ -76,6 +80,7 @@ applecensorship.com
 arkoselabs.com
 azureedge.net
 bingapis.com
+broadcom.com
 chatgpt.com
 citrix.com
 cloudflare-dns.com
@@ -120,7 +125,10 @@ one.one.one.one
 open-meteo.com
 openai.com
 openstreetmap.org
+proxyscrape.com
+rsc.cdn77.org
 rutracker.cc
 shadowmere.xyz
 tria.ge
+video.sibnet.ru
 ```
