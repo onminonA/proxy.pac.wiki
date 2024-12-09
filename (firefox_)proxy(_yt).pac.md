@@ -61,7 +61,7 @@ rsc.cdn77.org
 rutracker.cc
 shadowmere.xyz
 tria.ge
-video.sibnet.ru
+whoer.net
 ```
 
 <br>
@@ -130,5 +130,5 @@ rsc.cdn77.org
 rutracker.cc
 shadowmere.xyz
 tria.ge
-video.sibnet.ru
+whoer.net
 ```
