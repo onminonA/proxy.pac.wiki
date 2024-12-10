@@ -48,6 +48,8 @@ intercom.io
 intercomcdn.com
 launchdarkly.com
 mdns.mcast.net
+muscdn.com
+musical.ly
 nel.cloudflare.com
 nextcloud.com
 nnm-club.ws
@@ -63,7 +65,18 @@ proxyscrape.com
 rsc.cdn77.org
 rutracker.cc
 shadowmere.xyz
+sora.com
+tik-tokapi.com
+tiktok.com
+tiktokcdn-us.com
+tiktokcdn.com
+tiktokd.net
+tiktokd.org
+tiktokv.com
+tiktokv.us
+tiktokw.us
 tria.ge
+ttwstatic.com
 whoer.net
 ```
 
@@ -120,6 +133,8 @@ intercom.io
 intercomcdn.com
 launchdarkly.com
 mdns.mcast.net
+muscdn.com
+musical.ly
 nel.cloudflare.com
 nextcloud.com
 nnm-club.ws
@@ -135,6 +150,17 @@ proxyscrape.com
 rsc.cdn77.org
 rutracker.cc
 shadowmere.xyz
+sora.com
+tik-tokapi.com
+tiktok.com
+tiktokcdn-us.com
+tiktokcdn.com
+tiktokd.net
+tiktokd.org
+tiktokv.com
+tiktokv.us
+tiktokw.us
 tria.ge
+ttwstatic.com
 whoer.net
 ```
