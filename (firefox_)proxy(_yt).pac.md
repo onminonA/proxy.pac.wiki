@@ -9,6 +9,7 @@
 aaplimg.com
 applecensorship.com
 arkoselabs.com
+atlassian.com
 azureedge.net
 bingapis.com
 broadcom.com
@@ -80,6 +81,7 @@ Hosts added to the PAC file, in addition to the data from the RKN dump upload:
 aaplimg.com
 applecensorship.com
 arkoselabs.com
+atlassian.com
 azureedge.net
 bingapis.com
 broadcom.com
