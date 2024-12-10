@@ -13,7 +13,9 @@ azureedge.net
 bingapis.com
 broadcom.com
 chatgpt.com
+cisco.com
 citrix.com
+clamav.net
 cloudflare-dns.com
 cloudflare-ech.com
 collaboraoffice.com
@@ -82,7 +84,9 @@ azureedge.net
 bingapis.com
 broadcom.com
 chatgpt.com
+cisco.com
 citrix.com
+clamav.net
 cloudflare-dns.com
 cloudflare-ech.com
 collaboraoffice.com
