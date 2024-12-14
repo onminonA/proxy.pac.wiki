@@ -77,6 +77,7 @@ tiktokv.us
 tiktokw.us
 tria.ge
 ttwstatic.com
+viber.com
 whoer.net
 ```
 
@@ -162,5 +163,6 @@ tiktokv.us
 tiktokw.us
 tria.ge
 ttwstatic.com
+viber.com
 whoer.net
 ```
