@@ -62,9 +62,11 @@ open-meteo.com
 openai.com
 openstreetmap.org
 proxyscrape.com
+racevpn.com
 rsc.cdn77.org
 rutracker.cc
 shadowmere.xyz
+skobk.in
 sora.com
 tik-tokapi.com
 tiktok.com
@@ -79,6 +81,7 @@ tria.ge
 ttwstatic.com
 viber.com
 whoer.net
+yummyani.me
 ```
 
 <br>
@@ -148,9 +151,11 @@ open-meteo.com
 openai.com
 openstreetmap.org
 proxyscrape.com
+racevpn.com
 rsc.cdn77.org
 rutracker.cc
 shadowmere.xyz
+skobk.in
 sora.com
 tik-tokapi.com
 tiktok.com
@@ -165,4 +170,5 @@ tria.ge
 ttwstatic.com
 viber.com
 whoer.net
+yummyani.me
 ```
