@@ -38,9 +38,11 @@ dns.opendns.com
 dns.quad9.net
 doh.opendns.com
 download.prss.microsoft.com
+ente.io
 freedns.controld.com
 freefilesync.org
 globalcheck.net
+greasyfork.org
 hybrid-analysis.com
 intel.com
 intel.ru
@@ -68,6 +70,7 @@ rutracker.cc
 shadowmere.xyz
 skobk.in
 sora.com
+theyseeyourphotos.com
 tik-tokapi.com
 tiktok.com
 tiktokcdn-us.com
@@ -127,9 +130,11 @@ dns.opendns.com
 dns.quad9.net
 doh.opendns.com
 download.prss.microsoft.com
+ente.io
 freedns.controld.com
 freefilesync.org
 globalcheck.net
+greasyfork.org
 hybrid-analysis.com
 intel.com
 intel.ru
@@ -157,6 +162,7 @@ rutracker.cc
 shadowmere.xyz
 skobk.in
 sora.com
+theyseeyourphotos.com
 tik-tokapi.com
 tiktok.com
 tiktokcdn-us.com
