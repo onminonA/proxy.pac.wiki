@@ -69,6 +69,7 @@ rsc.cdn77.org
 rutracker.cc
 shadowmere.xyz
 skobk.in
+slow.pics
 sora.com
 theyseeyourphotos.com
 tik-tokapi.com
@@ -161,6 +162,7 @@ rsc.cdn77.org
 rutracker.cc
 shadowmere.xyz
 skobk.in
+slow.pics
 sora.com
 theyseeyourphotos.com
 tik-tokapi.com
