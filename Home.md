@@ -4,32 +4,6 @@
 
 <br>
 
-### Shadowsocks:
-
-* В трее нажать правой кнопкой мыши на Shadowsocks -> **"Сценарий настройки (PAC)"** -> выбрать **"Удаленный PAC"**.
-
-![Shadowsocks](https://github.com/onminonA/proxy.pac/assets/162370565/999fe3aa-c014-4373-83a0-f93bfb1b7302)
-
-<br>
-
-* В трее нажать правой кнопкой мыши на Shadowsocks -> **"Сценарий настройки (PAC)"** -> выбрать **"Редактировать URL удаленного PAC..."** -> вставить URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac -> **"OK"**.
-
-![Shadowsocks1](https://github.com/onminonA/proxy.pac/assets/162370565/a562a1e0-e5c6-4547-8338-fadd8fb43a80)
-
-<br>
-
-* В трее нажать правой кнопкой мыши на Shadowsocks -> **"Системный прокси-сервер"** -> выбрать **"Сценарий настройки (PAC)"**.
-
-![Shadowsocks3](https://github.com/onminonA/proxy.pac/assets/162370565/7931da15-5a62-4ca7-a8da-abfb6248bd0d)
-
-<br>
-
-Это работает.
-
-<br>
-<br>
-<br>
-
 ### Firefox:
 
 Должен быть установлен локальный прокcи (127.0.0.1 порт 1080).
@@ -65,6 +39,32 @@
 Это работает.
 
 <br>
+<br>
+<br>
+
+### Shadowsocks:
+
+* В трее нажать правой кнопкой мыши на Shadowsocks -> **"Сценарий настройки (PAC)"** -> выбрать **"Удаленный PAC"**.
+
+![Shadowsocks](https://github.com/onminonA/proxy.pac/assets/162370565/999fe3aa-c014-4373-83a0-f93bfb1b7302)
+
+<br>
+
+* В трее нажать правой кнопкой мыши на Shadowsocks -> **"Сценарий настройки (PAC)"** -> выбрать **"Редактировать URL удаленного PAC..."** -> вставить URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac -> **"OK"**.
+
+![Shadowsocks1](https://github.com/onminonA/proxy.pac/assets/162370565/a562a1e0-e5c6-4547-8338-fadd8fb43a80)
+
+<br>
+
+* В трее нажать правой кнопкой мыши на Shadowsocks -> **"Системный прокси-сервер"** -> выбрать **"Сценарий настройки (PAC)"**.
+
+![Shadowsocks3](https://github.com/onminonA/proxy.pac/assets/162370565/7931da15-5a62-4ca7-a8da-abfb6248bd0d)
+
+<br>
+
+Это работает.
+
+<br>
 
 ---
 
@@ -78,32 +78,6 @@
 
 ## How to use PAC file.
 
-<br>
-
-### Shadowsocks:
-
-* In tray click right button mouse on Shadowsocks -> **"PAC"** -> choose **"Online PAC"**.
-
-![Shadowsocks4](https://github.com/onminonA/proxy.pac/assets/162370565/33a0abf9-8dd8-4b2f-b207-22b0fb512fc5)
-
-<br>
-
-* In tray click right button mouse on Shadowsocks -> **"PAC"** -> choose **"Edit Online PAC URL..."** -> paste URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac -> **"OK"**.
-
-![Shadowsocks5](https://github.com/onminonA/proxy.pac/assets/162370565/fe709d41-125c-4661-ae55-24249789b8d3)
-
-<br>
-
-* In tray click right button mouse on Shadowsocks -> **"System Proxy"** -> choose **"PAC"**.
-
-![Shadowsocks6](https://github.com/onminonA/proxy.pac/assets/162370565/66a697c9-4451-460d-899e-b5093c7540b4)
-
-<br>
-
-It works.
-
-<br>
-<br>
 <br>
 
 ### Firefox:
@@ -135,6 +109,32 @@ Need installed local proxy (127.0.0.1 port 1080).
 <br>
 
 ![MS_System_Proxy2](https://github.com/user-attachments/assets/2e3399af-2e07-40a4-bb26-19fb3f848d69)
+
+<br>
+
+It works.
+
+<br>
+<br>
+<br>
+
+### Shadowsocks:
+
+* In tray click right button mouse on Shadowsocks -> **"PAC"** -> choose **"Online PAC"**.
+
+![Shadowsocks4](https://github.com/onminonA/proxy.pac/assets/162370565/33a0abf9-8dd8-4b2f-b207-22b0fb512fc5)
+
+<br>
+
+* In tray click right button mouse on Shadowsocks -> **"PAC"** -> choose **"Edit Online PAC URL..."** -> paste URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac -> **"OK"**.
+
+![Shadowsocks5](https://github.com/onminonA/proxy.pac/assets/162370565/fe709d41-125c-4661-ae55-24249789b8d3)
+
+<br>
+
+* In tray click right button mouse on Shadowsocks -> **"System Proxy"** -> choose **"PAC"**.
+
+![Shadowsocks6](https://github.com/onminonA/proxy.pac/assets/162370565/66a697c9-4451-460d-899e-b5093c7540b4)
 
 <br>
 
