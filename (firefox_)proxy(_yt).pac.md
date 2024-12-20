@@ -50,6 +50,7 @@ intercom.io
 intercomcdn.com
 launchdarkly.com
 mdns.mcast.net
+monitor-ru.net
 muscdn.com
 musical.ly
 nel.cloudflare.com
@@ -143,6 +144,7 @@ intercom.io
 intercomcdn.com
 launchdarkly.com
 mdns.mcast.net
+monitor-ru.net
 muscdn.com
 musical.ly
 nel.cloudflare.com
