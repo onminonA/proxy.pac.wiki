@@ -86,6 +86,7 @@ tria.ge
 ttwstatic.com
 viber.com
 whoer.net
+workos.com
 yummyani.me
 ```
 
@@ -180,5 +181,6 @@ tria.ge
 ttwstatic.com
 viber.com
 whoer.net
+workos.com
 yummyani.me
 ```
