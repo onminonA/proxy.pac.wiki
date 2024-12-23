@@ -34,6 +34,7 @@ discordcdn.com
 dns.cloudflare.com
 dns.controld.com
 dns.google
+dns.nextdns.io
 dns.opendns.com
 dns.quad9.net
 doh.opendns.com
@@ -129,6 +130,7 @@ discordcdn.com
 dns.cloudflare.com
 dns.controld.com
 dns.google
+dns.nextdns.io
 dns.opendns.com
 dns.quad9.net
 doh.opendns.com
