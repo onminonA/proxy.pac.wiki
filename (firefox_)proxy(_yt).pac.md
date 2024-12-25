@@ -2,7 +2,8 @@
 
 Хосты добавленные в PAC-файл, помимо данных из выгрузки дампа РКН:
 
-* в include-hosts добавлены домены:
+<details>
+<summary><strong>В include-hosts добавлены домены:</strong></summary>
 
 ```
 1e100.net
@@ -40,6 +41,7 @@ dns.quad9.net
 doh.opendns.com
 download.prss.microsoft.com
 ente.io
+euobserver.com
 freedns.controld.com
 freefilesync.org
 globalcheck.net
@@ -73,6 +75,7 @@ shadowmere.xyz
 skobk.in
 slow.pics
 sora.com
+spiceworks.com
 theyseeyourphotos.com
 tik-tokapi.com
 tiktok.com
@@ -90,6 +93,7 @@ whoer.net
 workos.com
 yummyani.me
 ```
+</details>
 
 <br>
 <br>
@@ -98,7 +102,8 @@ yummyani.me
 
 Hosts added to the PAC file, in addition to the data from the RKN dump upload:
 
-* в include-hosts added domains:
+<details>
+<summary><strong>Added domains to include-hosts:</strong></summary>
 
 ```
 1e100.net
@@ -136,6 +141,7 @@ dns.quad9.net
 doh.opendns.com
 download.prss.microsoft.com
 ente.io
+euobserver.com
 freedns.controld.com
 freefilesync.org
 globalcheck.net
@@ -169,6 +175,7 @@ shadowmere.xyz
 skobk.in
 slow.pics
 sora.com
+spiceworks.com
 theyseeyourphotos.com
 tik-tokapi.com
 tiktok.com
@@ -186,3 +193,4 @@ whoer.net
 workos.com
 yummyani.me
 ```
+</details>
