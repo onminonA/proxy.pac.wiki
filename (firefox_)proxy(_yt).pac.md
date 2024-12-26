@@ -52,6 +52,7 @@ intel.ru
 intercom.io
 intercomcdn.com
 launchdarkly.com
+matrix-client.matrix.org
 mdns.mcast.net
 monitor-ru.net
 muscdn.com
@@ -152,6 +153,7 @@ intel.ru
 intercom.io
 intercomcdn.com
 launchdarkly.com
+matrix-client.matrix.org
 mdns.mcast.net
 monitor-ru.net
 muscdn.com
