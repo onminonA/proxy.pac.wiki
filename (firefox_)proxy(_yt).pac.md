@@ -51,6 +51,7 @@ intel.com
 intel.ru
 intercom.io
 intercomcdn.com
+kinovod.pro
 launchdarkly.com
 matrix-client.matrix.org
 mdns.mcast.net
@@ -58,6 +59,7 @@ monitor-ru.net
 muscdn.com
 musical.ly
 nel.cloudflare.com
+netflix.com
 nextcloud.com
 nnm-club.ws
 nnmstatic.win
@@ -152,6 +154,7 @@ intel.com
 intel.ru
 intercom.io
 intercomcdn.com
+kinovod.pro
 launchdarkly.com
 matrix-client.matrix.org
 mdns.mcast.net
@@ -159,6 +162,7 @@ monitor-ru.net
 muscdn.com
 musical.ly
 nel.cloudflare.com
+netflix.com
 nextcloud.com
 nnm-club.ws
 nnmstatic.win
