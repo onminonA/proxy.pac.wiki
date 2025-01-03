@@ -8,7 +8,7 @@
 
 Должен быть установлен локальный прокcи (127.0.0.1 порт 1080).
 
-* **"Настройки"** -> **"Основные"** -> прокрутить вниз до **"Настройки сети"** -> **"Настроить"** -> выбрать параметр **"URL автоматической настройки прокси"** -> вставить URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/firefox_proxy.pac -> **"OK"**.
+* **"Настройки"** -> **"Основные"** -> прокрутить вниз до **"Настройки сети"** -> **"Настроить"** -> выбрать параметр **"URL автоматической настройки прокси"** -> вставить URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/firefox_proxy.pac или https://raw.githubusercontent.com/onminonA/proxy.pac/main/firefox_proxy_yt.pac (для проксирования видеопотока YouTube) -> **"OK"**.
 
 <br>
 
@@ -28,7 +28,7 @@
 Должен быть установлен локальный прокcи (127.0.0.1 порт 1080).
 > Маршрутизация трафика по каналам применяется для всей системы и установленных программ (если в настройках программ не указан иной прокси):
 
-* **"Параметры"** -> **"Сеть и Интернет"** -> **"Прокси-сервер"** -> _**включить**_ параметр **"Использовать сценарий настройки"** -> в поле **"Адрес сценария"** вставить URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac -> **"Сохранить"**. 
+* **"Параметры"** -> **"Сеть и Интернет"** -> **"Прокси-сервер"** -> _**включить**_ параметр **"Использовать сценарий настройки"** -> в поле **"Адрес сценария"** вставить URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac или https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_yt.pac (для проксирования видеопотока YouTube) -> **"Сохранить"**. 
 
 <br>
 
@@ -50,7 +50,7 @@
 
 <br>
 
-* В трее нажать правой кнопкой мыши на Shadowsocks -> **"Сценарий настройки (PAC)"** -> выбрать **"Редактировать URL удаленного PAC..."** -> вставить URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac -> **"OK"**.
+* В трее нажать правой кнопкой мыши на Shadowsocks -> **"Сценарий настройки (PAC)"** -> выбрать **"Редактировать URL удаленного PAC..."** -> вставить URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac или https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_yt.pac (для проксирования видеопотока YouTube) -> **"OK"**.
 
 ![Shadowsocks1](https://github.com/onminonA/proxy.pac/assets/162370565/a562a1e0-e5c6-4547-8338-fadd8fb43a80)
 
@@ -84,7 +84,7 @@
 
 Need installed local proxy (127.0.0.1 port 1080).
 
-* **"Settings"** -> **"General"** -> scroll down to **"Network Settings"** -> **"Settings"** -> choose a parameter **"Automatic proxy configuration URL"** -> paste URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/firefox_proxy.pac -> **"OK"**.
+* **"Settings"** -> **"General"** -> scroll down to **"Network Settings"** -> **"Settings"** -> choose a parameter **"Automatic proxy configuration URL"** -> paste URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/firefox_proxy.pac or https://raw.githubusercontent.com/onminonA/proxy.pac/main/firefox_proxy_yt.pac (for proxying the YouTube video stream) -> **"OK"**.
 
 <br>
 
@@ -104,7 +104,7 @@ It works.
 Need installed local proxy (127.0.0.1 port 1080).
 > Routing traffic by channels is used for the entire system and installed applications (unless another proxy is specified in the application settings):
 
-* **"Settings"** -> **"Network & Internet"** -> **"Proxy"** -> **"Use setup script"** parameter _**On**_ -> to the line **"Script address"** paste URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac -> **"Save"**. 
+* **"Settings"** -> **"Network & Internet"** -> **"Proxy"** -> **"Use setup script"** parameter _**On**_ -> to the line **"Script address"** paste URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac or https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_yt.pac (for proxying the YouTube video stream) -> **"Save"**. 
 
 <br>
 
@@ -126,7 +126,7 @@ It works.
 
 <br>
 
-* In tray click right button mouse on Shadowsocks -> **"PAC"** -> choose **"Edit Online PAC URL..."** -> paste URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac -> **"OK"**.
+* In tray click right button mouse on Shadowsocks -> **"PAC"** -> choose **"Edit Online PAC URL..."** -> paste URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac or https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_yt.pac (for proxying the YouTube video stream) -> **"OK"**.
 
 ![Shadowsocks5](https://github.com/onminonA/proxy.pac/assets/162370565/fe709d41-125c-4661-ae55-24249789b8d3)
 
