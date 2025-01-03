@@ -3,17 +3,27 @@
 Хосты добавленные в PAC-файл, помимо данных из выгрузки дампа РКН:
 
 <details>
-<summary><strong>В include-hosts добавлены домены:</strong></summary>
+<summary><strong>В include-hosts добавлены домены (нажмите, чтобы раскрыть список).</strong></summary>
 
 ```
 1e100.net
 aaplimg.com
+accounts.autodesk.com
+admx.help
+afcs.dellcdn.com
+ai.google.dev
+ajax.aspnetcdn.com
 applecensorship.com
+apt.grafana.com
 arkoselabs.com
+artifacts.elastic.co
 atlassian.com
+auth.grazie.ai
 azureedge.net
 bingapis.com
+bits.avcdn.net
 broadcom.com
+chat.groq.com
 chatgpt.com
 cisco.com
 citrix.com
@@ -22,6 +32,7 @@ cloudflare-dns.com
 cloudflare-ech.com
 collaboraoffice.com
 collaboraonline.com
+console.groq.com
 conversations.im
 copilot.microsoft.com
 data.microsoft.com
@@ -32,20 +43,28 @@ discord.media
 discordapp.com
 discordapp.net
 discordcdn.com
+dl.appstreaming.autodesk.com
+dl.grafana.com
 dns.cloudflare.com
 dns.controld.com
 dns.google
 dns.nextdns.io
 dns.opendns.com
 dns.quad9.net
+docs.fortinet.com
 doh.opendns.com
 download.prss.microsoft.com
+efulfillment.autodesk.com
 ente.io
 euobserver.com
+forums.chaos.com
 freedns.controld.com
 freefilesync.org
+gaming.amazon.com
 globalcheck.net
 greasyfork.org
+groupon.com
+grouponcdn.com
 hybrid-analysis.com
 intel.com
 intel.ru
@@ -58,6 +77,7 @@ mdns.mcast.net
 monitor-ru.net
 muscdn.com
 musical.ly
+mviskarada.gov.ua
 nel.cloudflare.com
 netflix.com
 nextcloud.com
@@ -70,15 +90,20 @@ one.one.one.one
 open-meteo.com
 openai.com
 openstreetmap.org
+platform.activestate.com
 proxyscrape.com
 racevpn.com
+rpm.grafana.com
 rsc.cdn77.org
 rutracker.cc
 shadowmere.xyz
+sites.fastspring.com
 skobk.in
 slow.pics
 sora.com
 spiceworks.com
+spotify.com
+support.ts.fujitsu.com
 theyseeyourphotos.com
 tik-tokapi.com
 tiktok.com
@@ -94,6 +119,7 @@ ttwstatic.com
 viber.com
 whoer.net
 workos.com
+www3.corsair.com
 yummyani.me
 ```
 </details>
@@ -106,17 +132,27 @@ yummyani.me
 Hosts added to the PAC file, in addition to the data from the RKN dump upload:
 
 <details>
-<summary><strong>Added domains to include-hosts:</strong></summary>
+<summary><strong>Added domains to include-hosts (click to expand list).</strong></summary>
 
 ```
 1e100.net
 aaplimg.com
+accounts.autodesk.com
+admx.help
+afcs.dellcdn.com
+ai.google.dev
+ajax.aspnetcdn.com
 applecensorship.com
+apt.grafana.com
 arkoselabs.com
+artifacts.elastic.co
 atlassian.com
+auth.grazie.ai
 azureedge.net
 bingapis.com
+bits.avcdn.net
 broadcom.com
+chat.groq.com
 chatgpt.com
 cisco.com
 citrix.com
@@ -125,6 +161,7 @@ cloudflare-dns.com
 cloudflare-ech.com
 collaboraoffice.com
 collaboraonline.com
+console.groq.com
 conversations.im
 copilot.microsoft.com
 data.microsoft.com
@@ -135,20 +172,28 @@ discord.media
 discordapp.com
 discordapp.net
 discordcdn.com
+dl.appstreaming.autodesk.com
+dl.grafana.com
 dns.cloudflare.com
 dns.controld.com
 dns.google
 dns.nextdns.io
 dns.opendns.com
 dns.quad9.net
+docs.fortinet.com
 doh.opendns.com
 download.prss.microsoft.com
+efulfillment.autodesk.com
 ente.io
 euobserver.com
+forums.chaos.com
 freedns.controld.com
 freefilesync.org
+gaming.amazon.com
 globalcheck.net
 greasyfork.org
+groupon.com
+grouponcdn.com
 hybrid-analysis.com
 intel.com
 intel.ru
@@ -161,6 +206,7 @@ mdns.mcast.net
 monitor-ru.net
 muscdn.com
 musical.ly
+mviskarada.gov.ua
 nel.cloudflare.com
 netflix.com
 nextcloud.com
@@ -173,15 +219,20 @@ one.one.one.one
 open-meteo.com
 openai.com
 openstreetmap.org
+platform.activestate.com
 proxyscrape.com
 racevpn.com
+rpm.grafana.com
 rsc.cdn77.org
 rutracker.cc
 shadowmere.xyz
+sites.fastspring.com
 skobk.in
 slow.pics
 sora.com
 spiceworks.com
+spotify.com
+support.ts.fujitsu.com
 theyseeyourphotos.com
 tik-tokapi.com
 tiktok.com
@@ -197,6 +248,10 @@ ttwstatic.com
 viber.com
 whoer.net
 workos.com
+www3.corsair.com
 yummyani.me
 ```
 </details>
+
+<br>
+<br>
