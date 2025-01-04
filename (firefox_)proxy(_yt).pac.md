@@ -322,6 +322,7 @@ rutracker.cc
 salesforce.com
 samsclub.com
 sap.com
+sbom.sh
 schaeffler.com
 schenker-tech.de
 screamingfrog.co.uk
@@ -777,6 +778,7 @@ rutracker.cc
 salesforce.com
 samsclub.com
 sap.com
+sbom.sh
 schaeffler.com
 schenker-tech.de
 screamingfrog.co.uk
