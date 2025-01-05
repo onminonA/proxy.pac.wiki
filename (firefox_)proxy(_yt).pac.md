@@ -162,6 +162,7 @@ game.co.uk
 gamestop.com
 getsafeonline.org
 ghidra-sre.org
+githubassets.com
 githubcopilot.com
 gitlab.com
 globalcheck.net
@@ -448,7 +449,7 @@ zoosk.com
 
 <br>
 
-_Часть доменов взято здесь - https://github.com/dartraiden/no-russia-hosts_
+_Часть доменов взяты здесь - https://github.com/dartraiden/no-russia-hosts_
 
 <br>
 <br>
@@ -618,6 +619,7 @@ game.co.uk
 gamestop.com
 getsafeonline.org
 ghidra-sre.org
+githubassets.com
 githubcopilot.com
 gitlab.com
 globalcheck.net
