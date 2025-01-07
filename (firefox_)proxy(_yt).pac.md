@@ -230,6 +230,7 @@ malwarebytes.com
 malwarebytes.org
 matrix-client.matrix.org
 mattermost.com
+max.com
 maximintegrated.com
 mbamupdates.com
 mbed.com
@@ -420,6 +421,7 @@ vpnunlimited.com
 vyos.io
 wakanim.tv
 walletconnect.com
+warnermediacdn.com
 watchguard.com
 weather.com
 webex.com
@@ -687,6 +689,7 @@ malwarebytes.com
 malwarebytes.org
 matrix-client.matrix.org
 mattermost.com
+max.com
 maximintegrated.com
 mbamupdates.com
 mbed.com
@@ -877,6 +880,7 @@ vpnunlimited.com
 vyos.io
 wakanim.tv
 walletconnect.com
+warnermediacdn.com
 watchguard.com
 weather.com
 webex.com
@@ -908,5 +912,6 @@ zoosk.com
 
 _Some of the domains are taken here - https://github.com/dartraiden/no-russia-hosts_
 
+<br>
 <br>
 <br>
