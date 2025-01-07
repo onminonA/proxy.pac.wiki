@@ -202,6 +202,7 @@ intel.se
 intellij.net
 intercom.io
 intercomcdn.com
+itch.zone
 jabra.com
 jetbrains.com
 joesandbox.com
@@ -661,6 +662,7 @@ intel.se
 intellij.net
 intercom.io
 intercomcdn.com
+itch.zone
 jabra.com
 jetbrains.com
 joesandbox.com
