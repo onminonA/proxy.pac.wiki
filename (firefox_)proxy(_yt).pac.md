@@ -300,6 +300,7 @@ promods.net
 proxyscrape.com
 ptc.com
 qaweb.dev
+qbittorrent.org
 qcad.org
 qt.io
 qualcomm.com
@@ -760,6 +761,7 @@ promods.net
 proxyscrape.com
 ptc.com
 qaweb.dev
+qbittorrent.org
 qcad.org
 qt.io
 qualcomm.com
