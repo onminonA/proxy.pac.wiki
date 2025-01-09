@@ -432,6 +432,7 @@ wetransfer.com
 whoer.net
 wikidot.com
 windguru.cz
+wixmp.com
 wk.cz
 wonderclub.com
 workos.com
@@ -893,6 +894,7 @@ wetransfer.com
 whoer.net
 wikidot.com
 windguru.cz
+wixmp.com
 wk.cz
 wonderclub.com
 workos.com
