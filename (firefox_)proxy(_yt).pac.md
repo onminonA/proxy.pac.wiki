@@ -343,6 +343,9 @@ setapp.com
 shadowmere.xyz
 shiksha.com
 siemens.com
+signal.art
+signal.org
+signalusers.org
 singlekey-id.com
 sketchup.com
 skobk.in
@@ -429,9 +432,11 @@ weather.com
 webex.com
 webscraper.io
 wetransfer.com
+whispersystems.org
 whoer.net
 wikidot.com
 windguru.cz
+wise.com
 wixmp.com
 wk.cz
 wonderclub.com
@@ -805,6 +810,9 @@ setapp.com
 shadowmere.xyz
 shiksha.com
 siemens.com
+signal.art
+signal.org
+signalusers.org
 singlekey-id.com
 sketchup.com
 skobk.in
@@ -891,9 +899,11 @@ weather.com
 webex.com
 webscraper.io
 wetransfer.com
+whispersystems.org
 whoer.net
 wikidot.com
 windguru.cz
+wise.com
 wixmp.com
 wk.cz
 wonderclub.com
