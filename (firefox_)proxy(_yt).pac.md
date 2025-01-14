@@ -38,6 +38,7 @@ atwiki.jp
 autodesk.com
 avcdn.net
 azureedge.net
+bacch.com
 battle.net
 beacon3d.com
 bestbuy.com
@@ -94,6 +95,7 @@ crunchyroll.com
 cybersecurity-help.cz
 data.microsoft.com
 databricks.com
+dating.com
 daz3d.com
 deepsource.com
 deepsource.io
@@ -149,6 +151,7 @@ formula1.com
 fortiguard.com
 fortinet.com
 fotoforensics.com
+foxtrot.com.ua
 freedns.controld.com
 freefilesync.org
 freeimages.com
@@ -160,6 +163,7 @@ g2a.com
 gambody.com
 game.co.uk
 gamestop.com
+geospy.ai
 getsafeonline.org
 ghidra-sre.org
 githubassets.com
@@ -184,6 +188,7 @@ healthline.com
 hex-rays.com
 home-connect.cn
 home-connect.com
+humblebundle.com
 hume.ai
 hybrid-analysis.com
 hyundainews.com
@@ -212,6 +217,7 @@ keepgrowing.in
 keepsolid.com
 kemono.su
 kinovod.pro
+kowalski7cc.xyz
 kroger.com
 launchdarkly.com
 ldoceonline.com
@@ -252,6 +258,7 @@ monster.ie
 mouser.com
 muscdn.com
 musical.ly
+mxlinux.org
 myfonts.com
 myprepaidcenter.com
 nel.cloudflare.com
@@ -379,6 +386,7 @@ tailscale.com
 te.com
 teamviewer.com
 templatemonster.com
+tenable.com
 terraform.io
 teslasoft.org
 theaudiodb.com
@@ -505,6 +513,7 @@ atwiki.jp
 autodesk.com
 avcdn.net
 azureedge.net
+bacch.com
 battle.net
 beacon3d.com
 bestbuy.com
@@ -561,6 +570,7 @@ crunchyroll.com
 cybersecurity-help.cz
 data.microsoft.com
 databricks.com
+dating.com
 daz3d.com
 deepsource.com
 deepsource.io
@@ -616,6 +626,7 @@ formula1.com
 fortiguard.com
 fortinet.com
 fotoforensics.com
+foxtrot.com.ua
 freedns.controld.com
 freefilesync.org
 freeimages.com
@@ -627,6 +638,7 @@ g2a.com
 gambody.com
 game.co.uk
 gamestop.com
+geospy.ai
 getsafeonline.org
 ghidra-sre.org
 githubassets.com
@@ -651,6 +663,7 @@ healthline.com
 hex-rays.com
 home-connect.cn
 home-connect.com
+humblebundle.com
 hume.ai
 hybrid-analysis.com
 hyundainews.com
@@ -679,6 +692,7 @@ keepgrowing.in
 keepsolid.com
 kemono.su
 kinovod.pro
+kowalski7cc.xyz
 kroger.com
 launchdarkly.com
 ldoceonline.com
@@ -719,6 +733,7 @@ monster.ie
 mouser.com
 muscdn.com
 musical.ly
+mxlinux.org
 myfonts.com
 myprepaidcenter.com
 nel.cloudflare.com
@@ -846,6 +861,7 @@ tailscale.com
 te.com
 teamviewer.com
 templatemonster.com
+tenable.com
 terraform.io
 teslasoft.org
 theaudiodb.com
