@@ -43,6 +43,7 @@ battle.net
 beacon3d.com
 bestbuy.com
 bgpmon.net
+bid.cars
 bingapis.com
 blackfriday.com
 blizzardwatch.com
@@ -54,6 +55,7 @@ bosch.de
 bradyid.com
 brave.com
 brawlstarsgame.com
+bricklink.com
 broadcom.com
 broccolionline.jp
 buf.build
@@ -340,6 +342,7 @@ schenker-tech.de
 screamingfrog.co.uk
 securitytrails.com
 seekvectorlogo.net
+semrush.com
 sendy.jp
 sentry.io
 serato.com
@@ -519,6 +522,7 @@ battle.net
 beacon3d.com
 bestbuy.com
 bgpmon.net
+bid.cars
 bingapis.com
 blackfriday.com
 blizzardwatch.com
@@ -530,6 +534,7 @@ bosch.de
 bradyid.com
 brave.com
 brawlstarsgame.com
+bricklink.com
 broadcom.com
 broccolionline.jp
 buf.build
@@ -816,6 +821,7 @@ schenker-tech.de
 screamingfrog.co.uk
 securitytrails.com
 seekvectorlogo.net
+semrush.com
 sendy.jp
 sentry.io
 serato.com
