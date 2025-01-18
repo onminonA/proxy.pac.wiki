@@ -104,6 +104,7 @@ dell.com
 dellcdn.com
 designify.com
 devart.com
+developer.nvidia.com
 devexpress.com
 devops.com
 dickssportinggoods.com
@@ -579,6 +580,7 @@ dell.com
 dellcdn.com
 designify.com
 devart.com
+developer.nvidia.com
 devexpress.com
 devops.com
 dickssportinggoods.com
