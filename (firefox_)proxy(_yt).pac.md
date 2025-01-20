@@ -62,7 +62,6 @@ buf.build
 buymeacoffee.com
 cambiumnetworks.com
 canva-apps.com
-canva.com
 capacitorjs.com
 capcut.com
 cdromance.org
@@ -541,7 +540,6 @@ buf.build
 buymeacoffee.com
 cambiumnetworks.com
 canva-apps.com
-canva.com
 capacitorjs.com
 capcut.com
 cdromance.org
