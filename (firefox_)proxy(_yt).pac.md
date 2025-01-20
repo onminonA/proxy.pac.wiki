@@ -159,7 +159,6 @@ freefilesync.org
 freeimages.com
 freemyip.com
 fujitsu.com
-furaffinity.net
 futurelearn.com
 g2a.com
 gambody.com
@@ -176,7 +175,6 @@ glpals.com
 google.dev
 gov.ua
 grafana.com
-grammarly.com
 grazie.ai
 greasyfork.org
 groq.com
@@ -217,14 +215,12 @@ joyreactor.cc
 jsfiddle.net
 keepgrowing.in
 keepsolid.com
-kemono.su
 kinovod.pro
 kowalski7cc.xyz
 kroger.com
 launchdarkly.com
 ldoceonline.com
 leica-geosystems.com
-letyshops.com
 lightning.ai
 linuxiac.com
 lipstickalley.com
@@ -233,7 +229,6 @@ llamameta.net
 logo.com
 lowes.com
 m3u.in
-macpaw.com
 macvendors.com
 malwarebytes.com
 malwarebytes.org
@@ -302,7 +297,6 @@ philscomputerlab.com
 phishtank.com
 pimeyes.com
 pinata.cloud
-pixabay.com
 plugin-alliance.com
 pluralsight.com
 promods.net
@@ -372,7 +366,6 @@ splunk.com
 splunkcloud.com
 spotify.com
 st.com
-stalker2.com
 steamidfinder.com
 steganos.com
 stockx.com
@@ -399,7 +392,6 @@ theyseeyourphotos.com
 thinkpads.com
 thomas-krenn.com
 ti.com
-tidal.com
 tik-tokapi.com
 tiktok.com
 tiktokcdn-us.com
@@ -460,7 +452,6 @@ xmg.gg
 yeggi.com
 yithemes.com
 yourdictionary.com
-yummyani.me
 zerossl.com
 zetalliance.org
 zf.com
@@ -637,7 +628,6 @@ freefilesync.org
 freeimages.com
 freemyip.com
 fujitsu.com
-furaffinity.net
 futurelearn.com
 g2a.com
 gambody.com
@@ -654,7 +644,6 @@ glpals.com
 google.dev
 gov.ua
 grafana.com
-grammarly.com
 grazie.ai
 greasyfork.org
 groq.com
@@ -695,14 +684,12 @@ joyreactor.cc
 jsfiddle.net
 keepgrowing.in
 keepsolid.com
-kemono.su
 kinovod.pro
 kowalski7cc.xyz
 kroger.com
 launchdarkly.com
 ldoceonline.com
 leica-geosystems.com
-letyshops.com
 lightning.ai
 linuxiac.com
 lipstickalley.com
@@ -711,7 +698,6 @@ llamameta.net
 logo.com
 lowes.com
 m3u.in
-macpaw.com
 macvendors.com
 malwarebytes.com
 malwarebytes.org
@@ -780,7 +766,6 @@ philscomputerlab.com
 phishtank.com
 pimeyes.com
 pinata.cloud
-pixabay.com
 plugin-alliance.com
 pluralsight.com
 promods.net
@@ -850,7 +835,6 @@ splunk.com
 splunkcloud.com
 spotify.com
 st.com
-stalker2.com
 steamidfinder.com
 steganos.com
 stockx.com
@@ -877,7 +861,6 @@ theyseeyourphotos.com
 thinkpads.com
 thomas-krenn.com
 ti.com
-tidal.com
 tik-tokapi.com
 tiktok.com
 tiktokcdn-us.com
@@ -938,7 +921,6 @@ xmg.gg
 yeggi.com
 yithemes.com
 yourdictionary.com
-yummyani.me
 zerossl.com
 zetalliance.org
 zf.com
