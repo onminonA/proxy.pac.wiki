@@ -210,6 +210,7 @@ intercomcdn.com
 itch.zone
 jabra.com
 jetbrains.com
+jikan.moe
 joesandbox.com
 joyreactor.cc
 jsfiddle.net
@@ -679,6 +680,7 @@ intercomcdn.com
 itch.zone
 jabra.com
 jetbrains.com
+jikan.moe
 joesandbox.com
 joyreactor.cc
 jsfiddle.net
