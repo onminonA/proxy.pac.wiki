@@ -105,7 +105,6 @@ dell.com
 dellcdn.com
 designify.com
 devart.com
-developer.nvidia.com
 devexpress.com
 devops.com
 dickssportinggoods.com
@@ -222,6 +221,7 @@ kroger.com
 launchdarkly.com
 ldoceonline.com
 leica-geosystems.com
+lightburnsoftware.com
 lightning.ai
 linuxiac.com
 lipstickalley.com
@@ -268,6 +268,7 @@ nordvpn.com
 norton.com
 notion.so
 nslookup.io
+nvidia.com
 nxp.com
 oaistatic.com
 oaiusercontent.com
@@ -300,6 +301,7 @@ pimeyes.com
 pinata.cloud
 plugin-alliance.com
 pluralsight.com
+pny.com
 promods.net
 proxyscrape.com
 ptc.com
@@ -410,6 +412,7 @@ truthsocial.com
 ttwstatic.com
 ubi.com
 ubnt.com
+ultimaker.com
 ultraedit.com
 unscreen.com
 vagrantcloud.com
@@ -575,7 +578,6 @@ dell.com
 dellcdn.com
 designify.com
 devart.com
-developer.nvidia.com
 devexpress.com
 devops.com
 dickssportinggoods.com
@@ -692,6 +694,7 @@ kroger.com
 launchdarkly.com
 ldoceonline.com
 leica-geosystems.com
+lightburnsoftware.com
 lightning.ai
 linuxiac.com
 lipstickalley.com
@@ -738,6 +741,7 @@ nordvpn.com
 norton.com
 notion.so
 nslookup.io
+nvidia.com
 nxp.com
 oaistatic.com
 oaiusercontent.com
@@ -770,6 +774,7 @@ pimeyes.com
 pinata.cloud
 plugin-alliance.com
 pluralsight.com
+pny.com
 promods.net
 proxyscrape.com
 ptc.com
@@ -880,6 +885,7 @@ truthsocial.com
 ttwstatic.com
 ubi.com
 ubnt.com
+ultimaker.com
 ultraedit.com
 unscreen.com
 vagrantcloud.com
