@@ -260,6 +260,7 @@ mxlinux.org
 myfonts.com
 myprepaidcenter.com
 nel.cloudflare.com
+netcraft.com
 netflix.com
 nextcloud.com
 nnm-club.ws
@@ -292,6 +293,7 @@ pandasecurity.com
 paraswap.io
 parsec.app
 pcbway.com
+pcgamesn.com
 pcmag.com
 perforce.com
 peter-tanner.com
@@ -305,6 +307,7 @@ pny.com
 promods.net
 proxyscrape.com
 ptc.com
+pump.fun
 qaweb.dev
 qbittorrent.org
 qcad.org
@@ -382,6 +385,7 @@ sysdig.com
 systemtek.co.uk
 tableau.com
 tailscale.com
+target.com
 te.com
 teamviewer.com
 templatemonster.com
@@ -433,6 +437,7 @@ vpnunlimited.com
 vyos.io
 wakanim.tv
 walletconnect.com
+walmart.com
 warnermediacdn.com
 watchguard.com
 weather.com
@@ -733,6 +738,7 @@ mxlinux.org
 myfonts.com
 myprepaidcenter.com
 nel.cloudflare.com
+netcraft.com
 netflix.com
 nextcloud.com
 nnm-club.ws
@@ -765,6 +771,7 @@ pandasecurity.com
 paraswap.io
 parsec.app
 pcbway.com
+pcgamesn.com
 pcmag.com
 perforce.com
 peter-tanner.com
@@ -778,6 +785,7 @@ pny.com
 promods.net
 proxyscrape.com
 ptc.com
+pump.fun
 qaweb.dev
 qbittorrent.org
 qcad.org
@@ -855,6 +863,7 @@ sysdig.com
 systemtek.co.uk
 tableau.com
 tailscale.com
+target.com
 te.com
 teamviewer.com
 templatemonster.com
@@ -906,6 +915,7 @@ vpnunlimited.com
 vyos.io
 wakanim.tv
 walletconnect.com
+walmart.com
 warnermediacdn.com
 watchguard.com
 weather.com
