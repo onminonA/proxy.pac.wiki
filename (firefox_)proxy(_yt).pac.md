@@ -40,6 +40,7 @@ avcdn.net
 azureedge.net
 bacch.com
 battle.net
+bbc.co.uk
 beacon3d.com
 bestbuy.com
 bgpmon.net
@@ -74,6 +75,7 @@ cisco.com
 cisecurity.org
 citrix.com
 clamav.net
+clarabridge.net
 claude.ai
 clevelandclinic.org
 clickup.com
@@ -134,6 +136,7 @@ elastic.co
 element14.com
 elevenlabs.io
 elgiganten.se
+engagor.com
 ente.io
 epicgames.com
 etsy.com
@@ -163,6 +166,7 @@ g2a.com
 gambody.com
 game.co.uk
 gamestop.com
+genspark.ai
 geospy.ai
 getsafeonline.org
 ghidra-sre.org
@@ -518,6 +522,7 @@ avcdn.net
 azureedge.net
 bacch.com
 battle.net
+bbc.co.uk
 beacon3d.com
 bestbuy.com
 bgpmon.net
@@ -552,6 +557,7 @@ cisco.com
 cisecurity.org
 citrix.com
 clamav.net
+clarabridge.net
 claude.ai
 clevelandclinic.org
 clickup.com
@@ -612,6 +618,7 @@ elastic.co
 element14.com
 elevenlabs.io
 elgiganten.se
+engagor.com
 ente.io
 epicgames.com
 etsy.com
@@ -641,6 +648,7 @@ g2a.com
 gambody.com
 game.co.uk
 gamestop.com
+genspark.ai
 geospy.ai
 getsafeonline.org
 ghidra-sre.org
