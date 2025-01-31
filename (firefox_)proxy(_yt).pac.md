@@ -170,6 +170,7 @@ genspark.ai
 geospy.ai
 getsafeonline.org
 ghidra-sre.org
+github.com
 githubassets.com
 githubcopilot.com
 gitlab.com
@@ -652,6 +653,7 @@ genspark.ai
 geospy.ai
 getsafeonline.org
 ghidra-sre.org
+github.com
 githubassets.com
 githubcopilot.com
 gitlab.com
