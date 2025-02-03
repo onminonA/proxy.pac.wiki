@@ -8,6 +8,7 @@
 ```
 1e100.net
 2407.pl
+6pm.com
 aaplimg.com
 activestate.com
 acurapartswarehouse.com
@@ -145,6 +146,7 @@ euobserver.com
 extremetech.com
 familysearch.org
 fanatical.com
+fast.com
 fastflux.ai
 fastspring.com
 findagrave.com
@@ -266,6 +268,7 @@ musical.ly
 mxlinux.org
 myfonts.com
 myprepaidcenter.com
+nba.com
 nel.cloudflare.com
 netcraft.com
 netflix.com
@@ -296,6 +299,7 @@ oracle.com
 oraclecloud.com
 ottg.app
 outflank.nl
+padi.com
 pandasecurity.com
 paraswap.io
 parsec.app
@@ -493,6 +497,7 @@ Hosts added to the PAC file, in addition to the data from the [RKN](https://en.w
 ```
 1e100.net
 2407.pl
+6pm.com
 aaplimg.com
 activestate.com
 acurapartswarehouse.com
@@ -630,6 +635,7 @@ euobserver.com
 extremetech.com
 familysearch.org
 fanatical.com
+fast.com
 fastflux.ai
 fastspring.com
 findagrave.com
@@ -751,6 +757,7 @@ musical.ly
 mxlinux.org
 myfonts.com
 myprepaidcenter.com
+nba.com
 nel.cloudflare.com
 netcraft.com
 netflix.com
@@ -781,6 +788,7 @@ oracle.com
 oraclecloud.com
 ottg.app
 outflank.nl
+padi.com
 pandasecurity.com
 paraswap.io
 parsec.app
