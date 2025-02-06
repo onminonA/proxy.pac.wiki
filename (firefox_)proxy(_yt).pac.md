@@ -98,6 +98,7 @@ crowdstrike.com
 crunchbase.com
 crunchyroll.com
 cybersecurity-help.cz
+darkproject.eu
 data.microsoft.com
 databricks.com
 dating.com
@@ -159,6 +160,7 @@ fortiguard.com
 fortinet.com
 fotoforensics.com
 foxtrot.com.ua
+framer.com
 freedns.controld.com
 freefilesync.org
 freeimages.com
@@ -430,6 +432,7 @@ ubnt.com
 ultimaker.com
 ultraedit.com
 unscreen.com
+v2fly.org
 vagrantcloud.com
 vaio.com
 vans.com
@@ -587,6 +590,7 @@ crowdstrike.com
 crunchbase.com
 crunchyroll.com
 cybersecurity-help.cz
+darkproject.eu
 data.microsoft.com
 databricks.com
 dating.com
@@ -648,6 +652,7 @@ fortiguard.com
 fortinet.com
 fotoforensics.com
 foxtrot.com.ua
+framer.com
 freedns.controld.com
 freefilesync.org
 freeimages.com
@@ -919,6 +924,7 @@ ubnt.com
 ultimaker.com
 ultraedit.com
 unscreen.com
+v2fly.org
 vagrantcloud.com
 vaio.com
 vans.com
