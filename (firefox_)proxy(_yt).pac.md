@@ -135,6 +135,7 @@ download.prss.microsoft.com
 dyson.com
 dyson.nl
 dyson.se
+ejayshop.com
 elastic.co
 element14.com
 elevenlabs.io
@@ -627,6 +628,7 @@ download.prss.microsoft.com
 dyson.com
 dyson.nl
 dyson.se
+ejayshop.com
 elastic.co
 element14.com
 elevenlabs.io
