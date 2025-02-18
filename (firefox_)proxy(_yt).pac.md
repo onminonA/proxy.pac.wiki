@@ -97,6 +97,7 @@ cpu-monkey.com
 crowdstrike.com
 crunchbase.com
 crunchyroll.com
+cvedetails.com
 cybersecurity-help.cz
 darkproject.eu
 data.microsoft.com
@@ -592,6 +593,7 @@ cpu-monkey.com
 crowdstrike.com
 crunchbase.com
 crunchyroll.com
+cvedetails.com
 cybersecurity-help.cz
 darkproject.eu
 data.microsoft.com
@@ -976,7 +978,7 @@ yourdictionary.com
 zerossl.com
 zetalliance.org
 zf.com
-zoosk.com### ### ### 
+zoosk.com
 ```
 </details>
 
