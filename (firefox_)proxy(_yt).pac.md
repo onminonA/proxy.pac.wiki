@@ -9,6 +9,7 @@
 1e100.net
 2407.pl
 6pm.com
+9to5linux.com
 aaplimg.com
 activestate.com
 acurapartswarehouse.com
@@ -37,6 +38,7 @@ arkoselabs.com
 atlassian.com
 atwiki.jp
 autodesk.com
+av-connection.com
 avcdn.net
 azureedge.net
 bacch.com
@@ -200,6 +202,7 @@ healthline.com
 hex-rays.com
 home-connect.cn
 home-connect.com
+howtouselinux.com
 humblebundle.com
 hume.ai
 hybrid-analysis.com
@@ -302,6 +305,7 @@ openai.com
 openstreetmap.org
 oracle.com
 oraclecloud.com
+ostechnix.com
 ottg.app
 outflank.nl
 padi.com
@@ -437,8 +441,10 @@ tria.ge
 trionworlds.com
 truthsocial.com
 ttwstatic.com
+tuxcare.com
 ubi.com
 ubnt.com
+ubuntuhandbook.org
 ultimaker.com
 ultraedit.com
 unscreen.com
@@ -512,6 +518,7 @@ Hosts added to the PAC file, in addition to the data from the [RKN](https://en.w
 1e100.net
 2407.pl
 6pm.com
+9to5linux.com
 aaplimg.com
 activestate.com
 acurapartswarehouse.com
@@ -540,6 +547,7 @@ arkoselabs.com
 atlassian.com
 atwiki.jp
 autodesk.com
+av-connection.com
 avcdn.net
 azureedge.net
 bacch.com
@@ -703,6 +711,7 @@ healthline.com
 hex-rays.com
 home-connect.cn
 home-connect.com
+howtouselinux.com
 humblebundle.com
 hume.ai
 hybrid-analysis.com
@@ -805,6 +814,7 @@ openai.com
 openstreetmap.org
 oracle.com
 oraclecloud.com
+ostechnix.com
 ottg.app
 outflank.nl
 padi.com
@@ -940,8 +950,10 @@ tria.ge
 trionworlds.com
 truthsocial.com
 ttwstatic.com
+tuxcare.com
 ubi.com
 ubnt.com
+ubuntuhandbook.org
 ultimaker.com
 ultraedit.com
 unscreen.com
