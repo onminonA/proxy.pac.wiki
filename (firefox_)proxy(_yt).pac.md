@@ -134,6 +134,7 @@ dns.opendns.com
 dns.quad9.net
 docker.io
 doh.opendns.com
+doompdf.dev
 download.prss.microsoft.com
 dyson.com
 dyson.nl
@@ -643,6 +644,7 @@ dns.opendns.com
 dns.quad9.net
 docker.io
 doh.opendns.com
+doompdf.dev
 download.prss.microsoft.com
 dyson.com
 dyson.nl
