@@ -46,7 +46,6 @@ battle.net
 bbc.co.uk
 beacon3d.com
 bestbuy.com
-bgpmon.net
 bid.cars
 bingapis.com
 blackfriday.com
@@ -301,6 +300,7 @@ oculus.com
 omv-extras.org
 one.one.one.one
 onfastspring.com
+onshape.com
 open-meteo.com
 openai.com
 openstreetmap.org
@@ -411,6 +411,7 @@ supercell.com
 swagger.io
 sysdig.com
 systemtek.co.uk
+tab.digital
 tableau.com
 tailscale.com
 target.com
@@ -556,7 +557,6 @@ battle.net
 bbc.co.uk
 beacon3d.com
 bestbuy.com
-bgpmon.net
 bid.cars
 bingapis.com
 blackfriday.com
@@ -811,6 +811,7 @@ oculus.com
 omv-extras.org
 one.one.one.one
 onfastspring.com
+onshape.com
 open-meteo.com
 openai.com
 openstreetmap.org
@@ -921,6 +922,7 @@ supercell.com
 swagger.io
 sysdig.com
 systemtek.co.uk
+tab.digital
 tableau.com
 tailscale.com
 target.com
