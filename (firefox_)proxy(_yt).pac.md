@@ -163,6 +163,7 @@ formula1.com
 fortiguard.com
 fortinet.com
 fotoforensics.com
+foxnews.com
 foxtrot.com.ua
 framer.com
 freedns.controld.com
@@ -203,6 +204,7 @@ hex-rays.com
 home-connect.cn
 home-connect.com
 howtouselinux.com
+hpe.com
 humblebundle.com
 hume.ai
 hybrid-analysis.com
@@ -333,6 +335,7 @@ pump.fun
 qaweb.dev
 qbittorrent.org
 qcad.org
+qobuz.com
 qt.io
 qualcomm.com
 quicknode.com
@@ -490,6 +493,7 @@ wunderground.com
 x.ai
 xbox.com
 xerox.com
+xfantazy.com
 xmg.gg
 yeggi.com
 yithemes.com
@@ -674,6 +678,7 @@ formula1.com
 fortiguard.com
 fortinet.com
 fotoforensics.com
+foxnews.com
 foxtrot.com.ua
 framer.com
 freedns.controld.com
@@ -714,6 +719,7 @@ hex-rays.com
 home-connect.cn
 home-connect.com
 howtouselinux.com
+hpe.com
 humblebundle.com
 hume.ai
 hybrid-analysis.com
@@ -844,6 +850,7 @@ pump.fun
 qaweb.dev
 qbittorrent.org
 qcad.org
+qobuz.com
 qt.io
 qualcomm.com
 quicknode.com
@@ -1001,6 +1008,7 @@ wunderground.com
 x.ai
 xbox.com
 xerox.com
+xfantazy.com
 xmg.gg
 yeggi.com
 yithemes.com
