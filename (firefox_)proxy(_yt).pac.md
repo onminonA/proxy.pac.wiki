@@ -37,6 +37,7 @@ applecensorship.com
 arkoselabs.com
 atlassian.com
 atwiki.jp
+augmentcode.com
 autodesk.com
 av-connection.com
 avcdn.net
@@ -143,6 +144,7 @@ elastic.co
 element14.com
 elevenlabs.io
 elgiganten.se
+eneba.com
 engagor.com
 ente.io
 epicgames.com
@@ -173,6 +175,7 @@ freemyip.com
 fujitsu.com
 futurelearn.com
 g2a.com
+g711.org
 gambody.com
 game.co.uk
 gamestop.com
@@ -188,6 +191,8 @@ globalcheck.net
 glpals.com
 google.dev
 googleadservices.com
+googleapis.com
+googleusercontent.com
 gov.ua
 grafana.com
 grazie.ai
@@ -195,6 +200,7 @@ greasyfork.org
 groq.com
 groupon.com
 grouponcdn.com
+gstatic.com
 guilded.gg
 habr.com
 hashicorp.com
@@ -210,6 +216,7 @@ hume.ai
 hybrid-analysis.com
 hyundainews.com
 iaai.com
+ibm.com
 icd10data.com
 idtech.services
 iherb.com
@@ -237,9 +244,12 @@ keepsolid.com
 kinovod.pro
 kowalski7cc.xyz
 kroger.com
+l.google.com
+langdock.com
 launchdarkly.com
 ldoceonline.com
 leica-geosystems.com
+lenso.ai
 lightburnsoftware.com
 lightning.ai
 linuxiac.com
@@ -261,6 +271,7 @@ mbed.com
 mdns.mcast.net
 megogo.net
 meraki.com
+meshcapade.com
 meta.com
 metademolab.com
 metopera.org
@@ -498,6 +509,9 @@ xmg.gg
 yeggi.com
 yithemes.com
 yourdictionary.com
+youtu.be
+youtube.com
+ytimg.com
 zerossl.com
 zetalliance.org
 zf.com
@@ -552,6 +566,7 @@ applecensorship.com
 arkoselabs.com
 atlassian.com
 atwiki.jp
+augmentcode.com
 autodesk.com
 av-connection.com
 avcdn.net
@@ -658,6 +673,7 @@ elastic.co
 element14.com
 elevenlabs.io
 elgiganten.se
+eneba.com
 engagor.com
 ente.io
 epicgames.com
@@ -688,6 +704,7 @@ freemyip.com
 fujitsu.com
 futurelearn.com
 g2a.com
+g711.org
 gambody.com
 game.co.uk
 gamestop.com
@@ -703,6 +720,8 @@ globalcheck.net
 glpals.com
 google.dev
 googleadservices.com
+googleapis.com
+googleusercontent.com
 gov.ua
 grafana.com
 grazie.ai
@@ -710,6 +729,7 @@ greasyfork.org
 groq.com
 groupon.com
 grouponcdn.com
+gstatic.com
 guilded.gg
 habr.com
 hashicorp.com
@@ -725,6 +745,7 @@ hume.ai
 hybrid-analysis.com
 hyundainews.com
 iaai.com
+ibm.com
 icd10data.com
 idtech.services
 iherb.com
@@ -752,9 +773,12 @@ keepsolid.com
 kinovod.pro
 kowalski7cc.xyz
 kroger.com
+l.google.com
+langdock.com
 launchdarkly.com
 ldoceonline.com
 leica-geosystems.com
+lenso.ai
 lightburnsoftware.com
 lightning.ai
 linuxiac.com
@@ -776,6 +800,7 @@ mbed.com
 mdns.mcast.net
 megogo.net
 meraki.com
+meshcapade.com
 meta.com
 metademolab.com
 metopera.org
@@ -1013,6 +1038,9 @@ xmg.gg
 yeggi.com
 yithemes.com
 yourdictionary.com
+youtu.be
+youtube.com
+ytimg.com
 zerossl.com
 zetalliance.org
 zf.com
