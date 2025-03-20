@@ -69,6 +69,7 @@ cambiumnetworks.com
 canva-apps.com
 capacitorjs.com
 capcut.com
+cdnjs.cloudflare.com
 cdromance.org
 certifytheweb.com
 cesium.com
@@ -475,6 +476,7 @@ ubnt.com
 ubuntuhandbook.org
 ultimaker.com
 ultraedit.com
+unpkg.com
 unscreen.com
 v2fly.org
 vagrantcloud.com
@@ -611,6 +613,7 @@ cambiumnetworks.com
 canva-apps.com
 capacitorjs.com
 capcut.com
+cdnjs.cloudflare.com
 cdromance.org
 certifytheweb.com
 cesium.com
@@ -1017,6 +1020,7 @@ ubnt.com
 ubuntuhandbook.org
 ultimaker.com
 ultraedit.com
+unpkg.com
 unscreen.com
 v2fly.org
 vagrantcloud.com
