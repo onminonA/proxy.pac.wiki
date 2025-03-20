@@ -9,6 +9,7 @@
 1e100.net
 2407.pl
 6pm.com
+8chan.moe
 9to5linux.com
 aaplimg.com
 activestate.com
@@ -115,6 +116,7 @@ designify.com
 devart.com
 devexpress.com
 devops.com
+dice.com
 dickssportinggoods.com
 diffblue.com
 digikey.com
@@ -147,6 +149,7 @@ elgiganten.se
 eneba.com
 engagor.com
 ente.io
+entrust.com
 epicgames.com
 etsy.com
 euobserver.com
@@ -182,6 +185,7 @@ gamestop.com
 genspark.ai
 geospy.ai
 getsafeonline.org
+ggpht.com
 ghidra-sre.org
 github.com
 githubassets.com
@@ -220,11 +224,13 @@ ibm.com
 icd10data.com
 idtech.services
 iherb.com
+ikea.com
 imagecache365.com
 imgxclub.com
 indeed.com
 infineon.com
 informit.com
+infotracer.com
 insanelymac.com
 intel.com
 intel.ru
@@ -242,6 +248,8 @@ jsfiddle.net
 keepgrowing.in
 keepsolid.com
 kinovod.pro
+klaviyo.com
+kmail-lists.com
 kowalski7cc.xyz
 kroger.com
 l.google.com
@@ -275,6 +283,7 @@ meshcapade.com
 meta.com
 metademolab.com
 metopera.org
+michaelkors.global
 microchip.com
 moneypuck.com
 mongodb.com
@@ -310,6 +319,7 @@ octopart-clicks.com
 octopart.com
 octostatic.com
 oculus.com
+omnissa.com
 omv-extras.org
 one.one.one.one
 onfastspring.com
@@ -334,6 +344,7 @@ perforce.com
 peter-tanner.com
 philscomputerlab.com
 phishtank.com
+photonengine.com
 pimeyes.com
 pinata.cloud
 plugin-alliance.com
@@ -453,6 +464,7 @@ tiktokv.us
 tiktokw.us
 timberland.com
 tmdb.org
+tommy.com
 tria.ge
 trionworlds.com
 truthsocial.com
@@ -490,6 +502,7 @@ we.tl
 weather.com
 webex.com
 webscraper.io
+wellfound.com
 wetransfer.com
 whispersystems.org
 whoer.net
@@ -538,6 +551,7 @@ Hosts added to the PAC file, in addition to the data from the [RKN](https://en.w
 1e100.net
 2407.pl
 6pm.com
+8chan.moe
 9to5linux.com
 aaplimg.com
 activestate.com
@@ -644,6 +658,7 @@ designify.com
 devart.com
 devexpress.com
 devops.com
+dice.com
 dickssportinggoods.com
 diffblue.com
 digikey.com
@@ -676,6 +691,7 @@ elgiganten.se
 eneba.com
 engagor.com
 ente.io
+entrust.com
 epicgames.com
 etsy.com
 euobserver.com
@@ -711,6 +727,7 @@ gamestop.com
 genspark.ai
 geospy.ai
 getsafeonline.org
+ggpht.com
 ghidra-sre.org
 github.com
 githubassets.com
@@ -749,11 +766,13 @@ ibm.com
 icd10data.com
 idtech.services
 iherb.com
+ikea.com
 imagecache365.com
 imgxclub.com
 indeed.com
 infineon.com
 informit.com
+infotracer.com
 insanelymac.com
 intel.com
 intel.ru
@@ -771,6 +790,8 @@ jsfiddle.net
 keepgrowing.in
 keepsolid.com
 kinovod.pro
+klaviyo.com
+kmail-lists.com
 kowalski7cc.xyz
 kroger.com
 l.google.com
@@ -804,6 +825,7 @@ meshcapade.com
 meta.com
 metademolab.com
 metopera.org
+michaelkors.global
 microchip.com
 moneypuck.com
 mongodb.com
@@ -839,6 +861,7 @@ octopart-clicks.com
 octopart.com
 octostatic.com
 oculus.com
+omnissa.com
 omv-extras.org
 one.one.one.one
 onfastspring.com
@@ -863,6 +886,7 @@ perforce.com
 peter-tanner.com
 philscomputerlab.com
 phishtank.com
+photonengine.com
 pimeyes.com
 pinata.cloud
 plugin-alliance.com
@@ -982,6 +1006,7 @@ tiktokv.us
 tiktokw.us
 timberland.com
 tmdb.org
+tommy.com
 tria.ge
 trionworlds.com
 truthsocial.com
@@ -1019,6 +1044,7 @@ we.tl
 weather.com
 webex.com
 webscraper.io
+wellfound.com
 wetransfer.com
 whispersystems.org
 whoer.net
