@@ -407,6 +407,7 @@ siemens.com
 signal.art
 signal.org
 signalusers.org
+simgbb.com
 singlekey-id.com
 sketchup.com
 skobk.in
@@ -447,6 +448,7 @@ templatemonster.com
 tenable.com
 terraform.io
 teslasoft.org
+textbin.net
 theaudiodb.com
 themoviedb.org
 thesassway.com
@@ -951,6 +953,7 @@ siemens.com
 signal.art
 signal.org
 signalusers.org
+simgbb.com
 singlekey-id.com
 sketchup.com
 skobk.in
@@ -991,6 +994,7 @@ templatemonster.com
 tenable.com
 terraform.io
 teslasoft.org
+textbin.net
 theaudiodb.com
 themoviedb.org
 thesassway.com
