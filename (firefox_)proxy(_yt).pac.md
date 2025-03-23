@@ -188,6 +188,7 @@ geospy.ai
 getsafeonline.org
 ggpht.com
 ghidra-sre.org
+ghostery.com
 github.com
 githubassets.com
 githubcopilot.com
@@ -510,6 +511,7 @@ wellfound.com
 wetransfer.com
 whispersystems.org
 whoer.net
+whotracks.me
 wikidot.com
 windguru.cz
 wise.com
@@ -734,6 +736,7 @@ geospy.ai
 getsafeonline.org
 ggpht.com
 ghidra-sre.org
+ghostery.com
 github.com
 githubassets.com
 githubcopilot.com
@@ -1056,6 +1059,7 @@ wellfound.com
 wetransfer.com
 whispersystems.org
 whoer.net
+whotracks.me
 wikidot.com
 windguru.cz
 wise.com
