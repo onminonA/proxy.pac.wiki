@@ -212,6 +212,7 @@ habr.com
 hashicorp.com
 hashkey.com
 healthline.com
+hetzner.com
 hex-rays.com
 home-connect.cn
 home-connect.com
@@ -443,6 +444,7 @@ tab.digital
 tableau.com
 tailscale.com
 target.com
+tcp-udp-ports.com
 te.com
 teamviewer.com
 templatemonster.com
@@ -760,6 +762,7 @@ habr.com
 hashicorp.com
 hashkey.com
 healthline.com
+hetzner.com
 hex-rays.com
 home-connect.cn
 home-connect.com
@@ -991,6 +994,7 @@ tab.digital
 tableau.com
 tailscale.com
 target.com
+tcp-udp-ports.com
 te.com
 teamviewer.com
 templatemonster.com
