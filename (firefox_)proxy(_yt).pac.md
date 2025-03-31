@@ -86,6 +86,7 @@ clevelandclinic.org
 clickup.com
 cloudflare-dns.com
 cloudflare-ech.com
+cloudflareclient.com
 cmems-du.eu
 cocalc.com
 codebrowser.dev
@@ -636,6 +637,7 @@ clevelandclinic.org
 clickup.com
 cloudflare-dns.com
 cloudflare-ech.com
+cloudflareclient.com
 cmems-du.eu
 cocalc.com
 codebrowser.dev
