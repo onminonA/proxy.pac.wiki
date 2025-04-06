@@ -71,6 +71,7 @@ capacitorjs.com
 capcut.com
 cdnjs.cloudflare.com
 cdromance.org
+census.gov
 certifytheweb.com
 cesium.com
 chaos.com
@@ -307,6 +308,7 @@ nel.cloudflare.com
 netcraft.com
 netflix.com
 nextcloud.com
+ngrok.com
 nnm-club.ws
 nnmstatic.win
 nordvpn.com
@@ -472,6 +474,7 @@ tiktokw.us
 timberland.com
 tmdb.org
 tommy.com
+torrindex.net
 tria.ge
 trionworlds.com
 truthsocial.com
@@ -622,6 +625,7 @@ capacitorjs.com
 capcut.com
 cdnjs.cloudflare.com
 cdromance.org
+census.gov
 certifytheweb.com
 cesium.com
 chaos.com
@@ -858,6 +862,7 @@ nel.cloudflare.com
 netcraft.com
 netflix.com
 nextcloud.com
+ngrok.com
 nnm-club.ws
 nnmstatic.win
 nordvpn.com
@@ -1023,6 +1028,7 @@ tiktokw.us
 timberland.com
 tmdb.org
 tommy.com
+torrindex.net
 tria.ge
 trionworlds.com
 truthsocial.com
