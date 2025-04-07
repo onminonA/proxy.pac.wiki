@@ -1,4 +1,4 @@
-# RU - [EN](https://github.com/onminonA/proxy.pac/wiki/Home/#en---ru)
+# RU - [EN](https://github.com/onminonA/proxy.pac/wiki/#en---ru)
 
 ## Как использовать PAC-файл.
 
@@ -26,13 +26,25 @@
 
 ### Системный прокси Windows:
 Должен быть установлен локальный прокcи (127.0.0.1 порт 1080).
-> Маршрутизация трафика по каналам применяется для всей системы и установленных программ (если в настройках программ не указан иной прокси):
+> Маршрутизация трафика по каналам применяется для всей системы и установленных программ (если в настройках программ не указан иной прокси).
+
+#### Для Windows 10 ([для Windows 11](https://github.com/onminonA/proxy.pac/wiki/#%D0%B4%D0%BB%D1%8F-windows-11-%D0%B4%D0%BB%D1%8F-windows-10)):
 
 * **"Параметры"** -> **"Сеть и Интернет"** -> **"Прокси-сервер"** -> _**включить**_ параметр **"Использовать сценарий настройки"** -> в поле **"Адрес сценария"** вставить URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac или https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_yt.pac (для проксирования видеопотока YouTube) -> **"Сохранить"**. 
 
 <br>
 
 ![MS_System_Proxy](https://github.com/user-attachments/assets/e5ef9bb7-693e-47c5-8749-61875154c020)
+
+<br>
+
+#### Для Windows 11 ([для Windows 10](https://github.com/onminonA/proxy.pac/wiki/#%D0%B4%D0%BB%D1%8F-windows-10-%D0%B4%D0%BB%D1%8F-windows-11)):
+
+* **"Параметры"** -> **"Сеть и Интернет"** -> **"Прокси-сервер"** -> в пункте **"Использовать сценарий настройки"** выбрать **"Настройка"** -> _**включить**_ параметр **"Использовать сценарий настройки"** -> в поле **"Адрес сценария"** вставить URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac или https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_yt.pac (для проксирования видеопотока YouTube) -> **"Сохранить"**.
+
+<br>
+
+![Windows11ru](https://github.com/user-attachments/assets/02242d91-bbd9-43ab-8e5c-0f67ba3a09f6)
 
 <br>
 
@@ -74,7 +86,7 @@
 
 
 
-# EN - [RU](https://github.com/onminonA/proxy.pac/wiki/Home/#ru---en)
+# EN - [RU](https://github.com/onminonA/proxy.pac/wiki/#ru---en)
 
 ## How to use PAC file.
 
@@ -84,7 +96,7 @@
 
 Need installed local proxy (127.0.0.1 port 1080).
 
-* **"Settings"** -> **"General"** -> scroll down to **"Network Settings"** -> **"Settings"** -> choose a parameter **"Automatic proxy configuration URL"** -> paste URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/firefox_proxy.pac or https://raw.githubusercontent.com/onminonA/proxy.pac/main/firefox_proxy_yt.pac (for proxying the YouTube video stream) -> **"OK"**.
+* **"Settings"** -> **"General"** -> scroll down to **"Network Settings"** -> **"Settings"** -> choose the parameter **"Automatic proxy configuration URL"** -> paste URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/firefox_proxy.pac or https://raw.githubusercontent.com/onminonA/proxy.pac/main/firefox_proxy_yt.pac (for proxying the YouTube video stream) -> **"OK"**.
 
 <br>
 
@@ -102,13 +114,26 @@ It works.
 
 ### System Proxy Windows:
 Need installed local proxy (127.0.0.1 port 1080).
-> Routing traffic by channels is used for the entire system and installed applications (unless another proxy is specified in the application settings):
+> Routing traffic by channels is used for the entire system and installed applications (unless another proxy is specified in the application settings).
+
+#### For Windows 10 ([for Windows 11](https://github.com/onminonA/proxy.pac/wiki/#for-windows-11-for-windows-10)):
 
 * **"Settings"** -> **"Network & Internet"** -> **"Proxy"** -> **"Use setup script"** parameter _**On**_ -> to the line **"Script address"** paste URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac or https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_yt.pac (for proxying the YouTube video stream) -> **"Save"**. 
 
 <br>
 
 ![MS_System_Proxy2](https://github.com/user-attachments/assets/2e3399af-2e07-40a4-bb26-19fb3f848d69)
+
+<br>
+
+
+#### For Windows 11 ([for Windows 10](https://github.com/onminonA/proxy.pac/wiki/#for-windows-10-for-windows-11)):
+
+* **"Settings"** -> **"Network & Internet"** -> **"Proxy"** -> in item **"Use setup script"** choose **"Set up"** -> **"Use setup script"** parameter _**On**_ -> to the line **"Script address"** paste URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac or https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_yt.pac (for proxying the YouTube video stream) -> **"Save"**.
+
+<br>
+
+![Windows11](https://github.com/user-attachments/assets/33669e63-1a2c-47bf-95d4-db7c8ad485be)
 
 <br>
 
