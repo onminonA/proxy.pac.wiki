@@ -34,6 +34,7 @@ anthropic.com
 anythingllm.com
 apiary.io
 aplawrence.com
+appcensorship.org
 applecensorship.com
 arkoselabs.com
 atlassian.com
@@ -194,6 +195,7 @@ ghostery.com
 github.com
 githubassets.com
 githubcopilot.com
+githubstatus.com
 gitlab.com
 globalcheck.net
 glpals.com
@@ -325,6 +327,7 @@ octopart-clicks.com
 octopart.com
 octostatic.com
 oculus.com
+oempartsonline.com
 omnissa.com
 omv-extras.org
 one.one.one.one
@@ -382,6 +385,7 @@ reka.ai
 remove.bg
 resp.app
 reverb.com
+robware.net
 rsc.cdn77.org
 rsms.me
 ruckuswireless.com
@@ -422,6 +426,7 @@ slow.pics
 smartbear.com
 snort.org
 soapui.org
+softpedia.com
 solarwinds.com
 sophos.com
 sora.com
@@ -521,6 +526,7 @@ whotracks.me
 wikidot.com
 windguru.cz
 wise.com
+withgoogle.com
 wixmp.com
 wk.cz
 wonderclub.com
@@ -588,6 +594,7 @@ anthropic.com
 anythingllm.com
 apiary.io
 aplawrence.com
+appcensorship.org
 applecensorship.com
 arkoselabs.com
 atlassian.com
@@ -748,6 +755,7 @@ ghostery.com
 github.com
 githubassets.com
 githubcopilot.com
+githubstatus.com
 gitlab.com
 globalcheck.net
 glpals.com
@@ -879,6 +887,7 @@ octopart-clicks.com
 octopart.com
 octostatic.com
 oculus.com
+oempartsonline.com
 omnissa.com
 omv-extras.org
 one.one.one.one
@@ -936,6 +945,7 @@ reka.ai
 remove.bg
 resp.app
 reverb.com
+robware.net
 rsc.cdn77.org
 rsms.me
 ruckuswireless.com
@@ -976,6 +986,7 @@ slow.pics
 smartbear.com
 snort.org
 soapui.org
+softpedia.com
 solarwinds.com
 sophos.com
 sora.com
@@ -1075,6 +1086,7 @@ whotracks.me
 wikidot.com
 windguru.cz
 wise.com
+withgoogle.com
 wixmp.com
 wk.cz
 wonderclub.com
