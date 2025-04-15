@@ -51,6 +51,7 @@ beacon3d.com
 bestbuy.com
 bid.cars
 bingapis.com
+bitnami.com
 blackfriday.com
 blizzardwatch.com
 bluesky-soft.com
@@ -507,6 +508,7 @@ veritas.com
 viber.com
 viperatech.com
 vmware.com
+vpnguild.org
 vpnunlimited.com
 vyos.io
 wakanim.tv
@@ -611,6 +613,7 @@ beacon3d.com
 bestbuy.com
 bid.cars
 bingapis.com
+bitnami.com
 blackfriday.com
 blizzardwatch.com
 bluesky-soft.com
@@ -1067,6 +1070,7 @@ veritas.com
 viber.com
 viperatech.com
 vmware.com
+vpnguild.org
 vpnunlimited.com
 vyos.io
 wakanim.tv
