@@ -142,7 +142,6 @@ dns.quad9.net
 docker.io
 doh.opendns.com
 doompdf.dev
-download.prss.microsoft.com
 dyson.com
 dyson.nl
 dyson.se
@@ -362,6 +361,7 @@ pluralsight.com
 pny.com
 promods.net
 proxyscrape.com
+prss.microsoft.com
 ptc.com
 pump.fun
 qaweb.dev
@@ -508,7 +508,6 @@ veritas.com
 viber.com
 viperatech.com
 vmware.com
-vpnguild.org
 vpnunlimited.com
 vyos.io
 wakanim.tv
@@ -704,7 +703,6 @@ dns.quad9.net
 docker.io
 doh.opendns.com
 doompdf.dev
-download.prss.microsoft.com
 dyson.com
 dyson.nl
 dyson.se
@@ -924,6 +922,7 @@ pluralsight.com
 pny.com
 promods.net
 proxyscrape.com
+prss.microsoft.com
 ptc.com
 pump.fun
 qaweb.dev
@@ -1070,7 +1069,6 @@ veritas.com
 viber.com
 viperatech.com
 vmware.com
-vpnguild.org
 vpnunlimited.com
 vyos.io
 wakanim.tv
