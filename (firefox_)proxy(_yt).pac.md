@@ -16,10 +16,25 @@ activestate.com
 acurapartswarehouse.com
 adafruit.com
 adam-audio.com
+adobe.activate.com
+adobe.com
+adobe.de
+adobe.io
+adobe.ipp
+adobe.net
+adobe.newoa
+adobe.ntp
+adobedtm.com
+adobeereg.com
+adobegenuine.com
+adobejanus.com
+adobelogin.com
 agar.io
 airbrake.io
+aistudio.google.com
 ajax.aspnetcdn.com
 alberta.ca
+alhurra.com
 alienwarearena.com
 alltrails.com
 alphacoders.com
@@ -145,6 +160,7 @@ doompdf.dev
 dyson.com
 dyson.nl
 dyson.se
+easyjet.com
 ejayshop.com
 elastic.co
 element14.com
@@ -186,6 +202,7 @@ g711.org
 gambody.com
 game.co.uk
 gamestop.com
+gemini.google.com
 genspark.ai
 geospy.ai
 getsafeonline.org
@@ -207,6 +224,7 @@ gov.ua
 grafana.com
 grazie.ai
 greasyfork.org
+grok.com
 groq.com
 groupon.com
 grouponcdn.com
@@ -215,6 +233,7 @@ guilded.gg
 habr.com
 hashicorp.com
 hashkey.com
+hath.network
 healthline.com
 hetzner.com
 hex-rays.com
@@ -243,8 +262,10 @@ intel.com
 intel.ru
 intel.se
 intellij.net
+intellipaat.com
 intercom.io
 intercomcdn.com
+iperf3serverlist.net
 itch.zone
 jabra.com
 jetbrains.com
@@ -283,7 +304,9 @@ max.com
 maximintegrated.com
 mbamupdates.com
 mbed.com
+mchost.guru
 mdns.mcast.net
+meest-shop.com
 megogo.net
 meraki.com
 meshcapade.com
@@ -292,6 +315,7 @@ metademolab.com
 metopera.org
 michaelkors.global
 microchip.com
+militarnyi.com
 moneypuck.com
 mongodb.com
 mongodb.net
@@ -315,6 +339,7 @@ nnm-club.ws
 nnmstatic.win
 nordvpn.com
 norton.com
+notebooklm.google
 notion.so
 nslookup.io
 nvidia.com
@@ -349,6 +374,7 @@ parts-express.com
 pcbway.com
 pcgamesn.com
 pcmag.com
+pdq.com
 perforce.com
 peter-tanner.com
 philscomputerlab.com
@@ -359,6 +385,7 @@ pinata.cloud
 plugin-alliance.com
 pluralsight.com
 pny.com
+prnt.sc
 promods.net
 proxyscrape.com
 prss.microsoft.com
@@ -447,8 +474,10 @@ stuff.co.nz
 summerana.com
 supercell.com
 swagger.io
+syncfusion.com
 sysdig.com
 systemtek.co.uk
+t3.chat
 tab.digital
 tableau.com
 tailscale.com
@@ -481,6 +510,7 @@ timberland.com
 tmdb.org
 tommy.com
 torrindex.net
+trae.ai
 tria.ge
 trionworlds.com
 truthsocial.com
@@ -489,6 +519,7 @@ tuxcare.com
 ubi.com
 ubnt.com
 ubuntuhandbook.org
+ui.com
 ultimaker.com
 ultraedit.com
 unpkg.com
@@ -577,10 +608,25 @@ activestate.com
 acurapartswarehouse.com
 adafruit.com
 adam-audio.com
+adobe.activate.com
+adobe.com
+adobe.de
+adobe.io
+adobe.ipp
+adobe.net
+adobe.newoa
+adobe.ntp
+adobedtm.com
+adobeereg.com
+adobegenuine.com
+adobejanus.com
+adobelogin.com
 agar.io
 airbrake.io
+aistudio.google.com
 ajax.aspnetcdn.com
 alberta.ca
+alhurra.com
 alienwarearena.com
 alltrails.com
 alphacoders.com
@@ -706,6 +752,7 @@ doompdf.dev
 dyson.com
 dyson.nl
 dyson.se
+easyjet.com
 ejayshop.com
 elastic.co
 element14.com
@@ -747,6 +794,7 @@ g711.org
 gambody.com
 game.co.uk
 gamestop.com
+gemini.google.com
 genspark.ai
 geospy.ai
 getsafeonline.org
@@ -768,6 +816,7 @@ gov.ua
 grafana.com
 grazie.ai
 greasyfork.org
+grok.com
 groq.com
 groupon.com
 grouponcdn.com
@@ -776,6 +825,7 @@ guilded.gg
 habr.com
 hashicorp.com
 hashkey.com
+hath.network
 healthline.com
 hetzner.com
 hex-rays.com
@@ -804,8 +854,10 @@ intel.com
 intel.ru
 intel.se
 intellij.net
+intellipaat.com
 intercom.io
 intercomcdn.com
+iperf3serverlist.net
 itch.zone
 jabra.com
 jetbrains.com
@@ -844,7 +896,9 @@ max.com
 maximintegrated.com
 mbamupdates.com
 mbed.com
+mchost.guru
 mdns.mcast.net
+meest-shop.com
 megogo.net
 meraki.com
 meshcapade.com
@@ -853,6 +907,7 @@ metademolab.com
 metopera.org
 michaelkors.global
 microchip.com
+militarnyi.com
 moneypuck.com
 mongodb.com
 mongodb.net
@@ -876,6 +931,7 @@ nnm-club.ws
 nnmstatic.win
 nordvpn.com
 norton.com
+notebooklm.google
 notion.so
 nslookup.io
 nvidia.com
@@ -910,6 +966,7 @@ parts-express.com
 pcbway.com
 pcgamesn.com
 pcmag.com
+pdq.com
 perforce.com
 peter-tanner.com
 philscomputerlab.com
@@ -920,6 +977,7 @@ pinata.cloud
 plugin-alliance.com
 pluralsight.com
 pny.com
+prnt.sc
 promods.net
 proxyscrape.com
 prss.microsoft.com
@@ -1008,8 +1066,10 @@ stuff.co.nz
 summerana.com
 supercell.com
 swagger.io
+syncfusion.com
 sysdig.com
 systemtek.co.uk
+t3.chat
 tab.digital
 tableau.com
 tailscale.com
@@ -1042,6 +1102,7 @@ timberland.com
 tmdb.org
 tommy.com
 torrindex.net
+trae.ai
 tria.ge
 trionworlds.com
 truthsocial.com
@@ -1050,6 +1111,7 @@ tuxcare.com
 ubi.com
 ubnt.com
 ubuntuhandbook.org
+ui.com
 ultimaker.com
 ultraedit.com
 unpkg.com
