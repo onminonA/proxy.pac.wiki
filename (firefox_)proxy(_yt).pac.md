@@ -94,6 +94,7 @@ cesium.com
 chaos.com
 chatfuel.com
 chatgpt.com
+checkout.steampowered.com
 cisco.com
 cisecurity.org
 citrix.com
@@ -151,7 +152,6 @@ dnb.com
 dns.cloudflare.com
 dns.controld.com
 dns.google
-dns.nextdns.io
 dns.opendns.com
 dns.quad9.net
 docker.io
@@ -298,7 +298,7 @@ m3u.in
 macvendors.com
 malwarebytes.com
 malwarebytes.org
-matrix-client.matrix.org
+matrix.org
 mattermost.com
 max.com
 maximintegrated.com
@@ -334,6 +334,7 @@ nel.cloudflare.com
 netcraft.com
 netflix.com
 nextcloud.com
+nextdns.io
 ngrok.com
 nnm-club.ws
 nnmstatic.win
@@ -686,6 +687,7 @@ cesium.com
 chaos.com
 chatfuel.com
 chatgpt.com
+checkout.steampowered.com
 cisco.com
 cisecurity.org
 citrix.com
@@ -743,7 +745,6 @@ dnb.com
 dns.cloudflare.com
 dns.controld.com
 dns.google
-dns.nextdns.io
 dns.opendns.com
 dns.quad9.net
 docker.io
@@ -890,7 +891,7 @@ m3u.in
 macvendors.com
 malwarebytes.com
 malwarebytes.org
-matrix-client.matrix.org
+matrix.org
 mattermost.com
 max.com
 maximintegrated.com
@@ -926,6 +927,7 @@ nel.cloudflare.com
 netcraft.com
 netflix.com
 nextcloud.com
+nextdns.io
 ngrok.com
 nnm-club.ws
 nnmstatic.win
