@@ -80,12 +80,14 @@ brawlstarsgame.com
 bricklink.com
 broadcom.com
 broccolionline.jp
+bsky.app
 buf.build
 buymeacoffee.com
 cambiumnetworks.com
 canva-apps.com
 capacitorjs.com
 capcut.com
+cdnbunny.org
 cdnjs.cloudflare.com
 cdromance.org
 census.gov
@@ -417,6 +419,7 @@ reverb.com
 robware.net
 rsc.cdn77.org
 rsms.me
+rtm.tnt-ea.com
 ruckuswireless.com
 rutracker.cc
 salesforce.com
@@ -673,12 +676,14 @@ brawlstarsgame.com
 bricklink.com
 broadcom.com
 broccolionline.jp
+bsky.app
 buf.build
 buymeacoffee.com
 cambiumnetworks.com
 canva-apps.com
 capacitorjs.com
 capcut.com
+cdnbunny.org
 cdnjs.cloudflare.com
 cdromance.org
 census.gov
@@ -1010,6 +1015,7 @@ reverb.com
 robware.net
 rsc.cdn77.org
 rsms.me
+rtm.tnt-ea.com
 ruckuswireless.com
 rutracker.cc
 salesforce.com
