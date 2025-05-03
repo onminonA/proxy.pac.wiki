@@ -93,6 +93,7 @@ cdromance.org
 census.gov
 certifytheweb.com
 cesium.com
+challenges.cloudflare.com
 chaos.com
 chatfuel.com
 chatgpt.com
@@ -233,6 +234,7 @@ grouponcdn.com
 gstatic.com
 guilded.gg
 habr.com
+haproxy.org
 hashicorp.com
 hashkey.com
 hath.network
@@ -689,6 +691,7 @@ cdromance.org
 census.gov
 certifytheweb.com
 cesium.com
+challenges.cloudflare.com
 chaos.com
 chatfuel.com
 chatgpt.com
@@ -829,6 +832,7 @@ grouponcdn.com
 gstatic.com
 guilded.gg
 habr.com
+haproxy.org
 hashicorp.com
 hashkey.com
 hath.network
