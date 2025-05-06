@@ -182,6 +182,7 @@ fanatical.com
 fast.com
 fastflux.ai
 fastspring.com
+faz.net
 findagrave.com
 flexpool.io
 flourish.studio
@@ -387,6 +388,7 @@ phishtank.com
 photonengine.com
 pimeyes.com
 pinata.cloud
+ping-admin.com
 plugin-alliance.com
 pluralsight.com
 pny.com
@@ -423,6 +425,7 @@ rsc.cdn77.org
 rsms.me
 rtm.tnt-ea.com
 ruckuswireless.com
+rustdesk.com
 rutracker.cc
 salesforce.com
 samsclub.com
@@ -465,6 +468,7 @@ solarwinds.com
 sophos.com
 sora.com
 spiceworks.com
+spiegel.de
 splunk.com
 splunkcloud.com
 spotify.com
@@ -780,6 +784,7 @@ fanatical.com
 fast.com
 fastflux.ai
 fastspring.com
+faz.net
 findagrave.com
 flexpool.io
 flourish.studio
@@ -985,6 +990,7 @@ phishtank.com
 photonengine.com
 pimeyes.com
 pinata.cloud
+ping-admin.com
 plugin-alliance.com
 pluralsight.com
 pny.com
@@ -1021,6 +1027,7 @@ rsc.cdn77.org
 rsms.me
 rtm.tnt-ea.com
 ruckuswireless.com
+rustdesk.com
 rutracker.cc
 salesforce.com
 samsclub.com
@@ -1063,6 +1070,7 @@ solarwinds.com
 sophos.com
 sora.com
 spiceworks.com
+spiegel.de
 splunk.com
 splunkcloud.com
 spotify.com
