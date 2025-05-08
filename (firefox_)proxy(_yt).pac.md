@@ -87,6 +87,7 @@ cambiumnetworks.com
 canva-apps.com
 capacitorjs.com
 capcut.com
+cdn77.com
 cdnbunny.org
 cdnjs.cloudflare.com
 cdromance.org
@@ -560,6 +561,7 @@ we.tl
 weather.com
 webex.com
 webscraper.io
+websense.com
 wellfound.com
 wetransfer.com
 whispersystems.org
@@ -689,6 +691,7 @@ cambiumnetworks.com
 canva-apps.com
 capacitorjs.com
 capcut.com
+cdn77.com
 cdnbunny.org
 cdnjs.cloudflare.com
 cdromance.org
@@ -1162,6 +1165,7 @@ we.tl
 weather.com
 webex.com
 webscraper.io
+websense.com
 wellfound.com
 wetransfer.com
 whispersystems.org
