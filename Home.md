@@ -8,11 +8,11 @@
 
 Должен быть установлен локальный прокcи (127.0.0.1 порт 1080).
 
-* **"Настройки"** -> **"Основные"** -> прокрутить вниз до **"Настройки сети"** -> **"Настроить"** -> выбрать параметр **"URL автоматической настройки прокси"** -> вставить URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/firefox_proxy.pac или https://raw.githubusercontent.com/onminonA/proxy.pac/main/firefox_proxy_yt.pac (для проксирования видеопотока YouTube) -> **"OK"**.
+* **"Настройки"** -> **"Основные"** -> прокрутить вниз до **"Настройки сети"** -> **"Настроить"** -> выбрать параметр **"URL автоматической настройки прокси"** -> вставить URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac или https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_yt.pac (для проксирования видеопотока YouTube) -> **"OK"**.
 
 <br>
 
-![Firefox1](https://github.com/user-attachments/assets/e76bfef1-71e0-4af7-b8e6-b58d74f6f2aa)
+![Firefox1](https://github.com/user-attachments/assets/4127427a-baec-4776-b2b9-d932282bf9c5)
 
 <br>
 
@@ -96,11 +96,11 @@
 
 Need installed local proxy (127.0.0.1 port 1080).
 
-* **"Settings"** -> **"General"** -> scroll down to **"Network Settings"** -> **"Settings"** -> choose the parameter **"Automatic proxy configuration URL"** -> paste URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/firefox_proxy.pac or https://raw.githubusercontent.com/onminonA/proxy.pac/main/firefox_proxy_yt.pac (for proxying the YouTube video stream) -> **"OK"**.
+* **"Settings"** -> **"General"** -> scroll down to **"Network Settings"** -> **"Settings"** -> choose the parameter **"Automatic proxy configuration URL"** -> paste URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac or https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_yt.pac (for proxying the YouTube video stream) -> **"OK"**.
 
 <br>
 
-![Firefox2](https://github.com/user-attachments/assets/d92e0ae2-83a3-44ed-b441-cbf4a738f08d)
+![Firefox2](https://github.com/user-attachments/assets/b80206b7-a97b-40a0-8010-c459c43f0341)
 
 <br>
 
