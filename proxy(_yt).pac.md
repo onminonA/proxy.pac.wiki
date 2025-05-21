@@ -47,6 +47,7 @@ angryemailtranslator.com
 annimon.com
 anthropic.com
 anythingllm.com
+api.imgur.com
 apiary.io
 aplawrence.com
 appcensorship.org
@@ -550,6 +551,7 @@ veritas.com
 viber.com
 viperatech.com
 vmware.com
+vpngate.net
 vpnunlimited.com
 vyos.io
 wakanim.tv
@@ -651,6 +653,7 @@ angryemailtranslator.com
 annimon.com
 anthropic.com
 anythingllm.com
+api.imgur.com
 apiary.io
 aplawrence.com
 appcensorship.org
@@ -1154,6 +1157,7 @@ veritas.com
 viber.com
 viperatech.com
 vmware.com
+vpngate.net
 vpnunlimited.com
 vyos.io
 wakanim.tv
