@@ -45,6 +45,7 @@ amd.com
 analog.com
 angryemailtranslator.com
 annimon.com
+ansys.com
 anthropic.com
 anythingllm.com
 api.imgur.com
@@ -275,6 +276,7 @@ intercomcdn.com
 iperf3serverlist.net
 itch.zone
 jabra.com
+jetbrains.ai
 jetbrains.com
 jikan.moe
 joesandbox.com
@@ -528,6 +530,7 @@ trionworlds.com
 truthsocial.com
 ttwstatic.com
 tuxcare.com
+tvn24.pl
 ubi.com
 ubnt.com
 ubuntuhandbook.org
@@ -559,6 +562,7 @@ walletconnect.com
 walmart.com
 warnermediacdn.com
 watchguard.com
+wdfiles.com
 we.tl
 weather.com
 webex.com
@@ -651,6 +655,7 @@ amd.com
 analog.com
 angryemailtranslator.com
 annimon.com
+ansys.com
 anthropic.com
 anythingllm.com
 api.imgur.com
@@ -881,6 +886,7 @@ intercomcdn.com
 iperf3serverlist.net
 itch.zone
 jabra.com
+jetbrains.ai
 jetbrains.com
 jikan.moe
 joesandbox.com
@@ -1134,6 +1140,7 @@ trionworlds.com
 truthsocial.com
 ttwstatic.com
 tuxcare.com
+tvn24.pl
 ubi.com
 ubnt.com
 ubuntuhandbook.org
@@ -1165,6 +1172,7 @@ walletconnect.com
 walmart.com
 warnermediacdn.com
 watchguard.com
+wdfiles.com
 we.tl
 weather.com
 webex.com
