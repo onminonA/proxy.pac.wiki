@@ -97,6 +97,7 @@ cdromance.org
 census.gov
 certifytheweb.com
 cesium.com
+cfapi.net
 challenges.cloudflare.com
 chaos.com
 chatfuel.com
@@ -135,6 +136,7 @@ data.microsoft.com
 databricks.com
 dating.com
 daz3d.com
+deepl.com
 deepsource.com
 deepsource.io
 deezer.com
@@ -708,6 +710,7 @@ cdromance.org
 census.gov
 certifytheweb.com
 cesium.com
+cfapi.net
 challenges.cloudflare.com
 chaos.com
 chatfuel.com
@@ -746,6 +749,7 @@ data.microsoft.com
 databricks.com
 dating.com
 daz3d.com
+deepl.com
 deepsource.com
 deepsource.io
 deezer.com
