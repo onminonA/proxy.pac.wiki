@@ -289,6 +289,7 @@ jsfiddle.net
 keepgrowing.in
 keepsolid.com
 kinovod.pro
+klarna.com
 klaviyo.com
 kmail-lists.com
 kowalski7cc.xyz
@@ -905,6 +906,7 @@ jsfiddle.net
 keepgrowing.in
 keepsolid.com
 kinovod.pro
+klarna.com
 klaviyo.com
 kmail-lists.com
 kowalski7cc.xyz
