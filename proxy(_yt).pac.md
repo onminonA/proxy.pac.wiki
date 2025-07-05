@@ -534,6 +534,7 @@ trae.ai
 tria.ge
 trionworlds.com
 truthsocial.com
+ttvnw.net
 ttwstatic.com
 tuxcare.com
 tvn24.pl
@@ -1151,6 +1152,7 @@ trae.ai
 tria.ge
 trionworlds.com
 truthsocial.com
+ttvnw.net
 ttwstatic.com
 tuxcare.com
 tvn24.pl
