@@ -104,6 +104,7 @@ chaos.com
 chatfuel.com
 chatgpt.com
 checkout.steampowered.com
+cici.com
 cisco.com
 cisecurity.org
 citrix.com
@@ -231,6 +232,7 @@ google.dev
 googleadservices.com
 googleapis.com
 googleusercontent.com
+gost.run
 gov.ua
 grafana.com
 grazie.ai
@@ -398,7 +400,6 @@ phishtank.com
 photonengine.com
 pimeyes.com
 pinata.cloud
-ping-admin.com
 plugin-alliance.com
 pluralsight.com
 pny.com
@@ -722,6 +723,7 @@ chaos.com
 chatfuel.com
 chatgpt.com
 checkout.steampowered.com
+cici.com
 cisco.com
 cisecurity.org
 citrix.com
@@ -849,6 +851,7 @@ google.dev
 googleadservices.com
 googleapis.com
 googleusercontent.com
+gost.run
 gov.ua
 grafana.com
 grazie.ai
@@ -1016,7 +1019,6 @@ phishtank.com
 photonengine.com
 pimeyes.com
 pinata.cloud
-ping-admin.com
 plugin-alliance.com
 pluralsight.com
 pny.com
