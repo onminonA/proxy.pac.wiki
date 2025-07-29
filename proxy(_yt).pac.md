@@ -113,6 +113,7 @@ clarabridge.net
 claude.ai
 clevelandclinic.org
 clickup.com
+cloud.com
 cloudflare-dns.com
 cloudflare-ech.com
 cloudflareclient.com
@@ -419,6 +420,7 @@ quicknode.com
 racevpn.com
 radarr.video
 ratatype.com
+raycast-releases.com
 raycast.com
 razer.com
 readdle.com
@@ -732,6 +734,7 @@ clarabridge.net
 claude.ai
 clevelandclinic.org
 clickup.com
+cloud.com
 cloudflare-dns.com
 cloudflare-ech.com
 cloudflareclient.com
@@ -1038,6 +1041,7 @@ quicknode.com
 racevpn.com
 radarr.video
 ratatype.com
+raycast-releases.com
 raycast.com
 razer.com
 readdle.com
