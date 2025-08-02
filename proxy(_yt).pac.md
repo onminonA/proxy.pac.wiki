@@ -419,6 +419,7 @@ qobuz.com
 qt.io
 qualcomm.com
 quicknode.com
+qwant.com
 racevpn.com
 radarr.video
 ratatype.com
@@ -1043,6 +1044,7 @@ qobuz.com
 qt.io
 qualcomm.com
 quicknode.com
+qwant.com
 racevpn.com
 radarr.video
 ratatype.com
