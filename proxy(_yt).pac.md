@@ -169,6 +169,7 @@ dns.quad9.net
 docker.io
 doh.opendns.com
 doompdf.dev
+duckduckgo.com
 dyson.com
 dyson.nl
 dyson.se
@@ -289,6 +290,7 @@ jikan.moe
 joesandbox.com
 joyreactor.cc
 jsfiddle.net
+jtvnw.net
 keepgrowing.in
 keepsolid.com
 kinovod.pro
@@ -480,6 +482,7 @@ softpedia.com
 solarwinds.com
 sophos.com
 sora.com
+speedtest.net
 spiceworks.com
 spiegel.de
 splunk.com
@@ -790,6 +793,7 @@ dns.quad9.net
 docker.io
 doh.opendns.com
 doompdf.dev
+duckduckgo.com
 dyson.com
 dyson.nl
 dyson.se
@@ -910,6 +914,7 @@ jikan.moe
 joesandbox.com
 joyreactor.cc
 jsfiddle.net
+jtvnw.net
 keepgrowing.in
 keepsolid.com
 kinovod.pro
@@ -1101,6 +1106,7 @@ softpedia.com
 solarwinds.com
 sophos.com
 sora.com
+speedtest.net
 spiceworks.com
 spiegel.de
 splunk.com
