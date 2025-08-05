@@ -249,6 +249,7 @@ habr.com
 haproxy.org
 hashicorp.com
 hashkey.com
+hashtap.com
 hath.network
 healthline.com
 hetzner.com
@@ -874,6 +875,7 @@ habr.com
 haproxy.org
 hashicorp.com
 hashkey.com
+hashtap.com
 hath.network
 healthline.com
 hetzner.com
