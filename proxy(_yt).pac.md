@@ -30,6 +30,7 @@ adobegenuine.com
 adobejanus.com
 adobelogin.com
 agar.io
+ahrefs.com
 airbrake.io
 aistudio.google.com
 ajax.aspnetcdn.com
@@ -59,6 +60,7 @@ atl-paas.net
 atlassian.com
 atwiki.jp
 augmentcode.com
+auth0.com
 autodesk.com
 av-connection.com
 avcdn.net
@@ -101,6 +103,7 @@ cesium.com
 cfapi.net
 challenges.cloudflare.com
 chaos.com
+chat.com
 chatfuel.com
 chatgpt.com
 checkout.steampowered.com
@@ -160,6 +163,7 @@ discordapp.com
 discordapp.net
 discordcdn.com
 disctech.com
+distrowatch.com
 dnb.com
 dns.cloudflare.com
 dns.controld.com
@@ -284,6 +288,7 @@ intercom.io
 intercomcdn.com
 iperf3serverlist.net
 itch.zone
+itv.live
 jabra.com
 jetbrains.ai
 jetbrains.com
@@ -656,6 +661,7 @@ adobegenuine.com
 adobejanus.com
 adobelogin.com
 agar.io
+ahrefs.com
 airbrake.io
 aistudio.google.com
 ajax.aspnetcdn.com
@@ -685,6 +691,7 @@ atl-paas.net
 atlassian.com
 atwiki.jp
 augmentcode.com
+auth0.com
 autodesk.com
 av-connection.com
 avcdn.net
@@ -727,6 +734,7 @@ cesium.com
 cfapi.net
 challenges.cloudflare.com
 chaos.com
+chat.com
 chatfuel.com
 chatgpt.com
 checkout.steampowered.com
@@ -786,6 +794,7 @@ discordapp.com
 discordapp.net
 discordcdn.com
 disctech.com
+distrowatch.com
 dnb.com
 dns.cloudflare.com
 dns.controld.com
@@ -910,6 +919,7 @@ intercom.io
 intercomcdn.com
 iperf3serverlist.net
 itch.zone
+itv.live
 jabra.com
 jetbrains.ai
 jetbrains.com
