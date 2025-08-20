@@ -241,6 +241,7 @@ googleusercontent.com
 gost.run
 gov.ua
 grafana.com
+grafana.net
 grazie.ai
 greasyfork.org
 grok.com
@@ -872,6 +873,7 @@ googleusercontent.com
 gost.run
 gov.ua
 grafana.com
+grafana.net
 grazie.ai
 greasyfork.org
 grok.com
