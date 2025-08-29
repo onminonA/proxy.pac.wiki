@@ -498,6 +498,7 @@ splunkcloud.com
 spotify.com
 st.com
 starchart.cc
+statping.com
 steamidfinder.com
 steganos.com
 stereophile.com
@@ -1130,6 +1131,7 @@ splunkcloud.com
 spotify.com
 st.com
 starchart.cc
+statping.com
 steamidfinder.com
 steganos.com
 stereophile.com
