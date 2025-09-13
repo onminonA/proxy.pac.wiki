@@ -256,6 +256,7 @@ hashicorp.com
 hashkey.com
 hashtap.com
 hath.network
+hbomax.com
 healthline.com
 hetzner.com
 hex-rays.com
@@ -322,6 +323,7 @@ logo.com
 lowes.com
 m3u.in
 macvendors.com
+malw.link
 malwarebytes.com
 malwarebytes.org
 matrix.org
@@ -889,6 +891,7 @@ hashicorp.com
 hashkey.com
 hashtap.com
 hath.network
+hbomax.com
 healthline.com
 hetzner.com
 hex-rays.com
@@ -955,6 +958,7 @@ logo.com
 lowes.com
 m3u.in
 macvendors.com
+malw.link
 malwarebytes.com
 malwarebytes.org
 matrix.org
