@@ -231,6 +231,7 @@ github.com
 githubassets.com
 githubcopilot.com
 githubstatus.com
+githubusercontent.com
 gitlab.com
 globalcheck.net
 glpals.com
@@ -866,6 +867,7 @@ github.com
 githubassets.com
 githubcopilot.com
 githubstatus.com
+githubusercontent.com
 gitlab.com
 globalcheck.net
 glpals.com
