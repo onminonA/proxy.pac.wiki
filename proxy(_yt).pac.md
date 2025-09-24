@@ -106,6 +106,7 @@ chaos.com
 chat.com
 chatfuel.com
 chatgpt.com
+checkadblock.ru
 checkout.steampowered.com
 cici.com
 cisco.com
@@ -331,6 +332,7 @@ matrix.org
 mattermost.com
 max.com
 maximintegrated.com
+maxthon.com
 mbamupdates.com
 mbed.com
 mchost.guru
@@ -402,6 +404,7 @@ pandasecurity.com
 paraswap.io
 parsec.app
 parts-express.com
+pathofdiablo.com
 pcbway.com
 pcgamesn.com
 pcmag.com
@@ -742,6 +745,7 @@ chaos.com
 chat.com
 chatfuel.com
 chatgpt.com
+checkadblock.ru
 checkout.steampowered.com
 cici.com
 cisco.com
@@ -967,6 +971,7 @@ matrix.org
 mattermost.com
 max.com
 maximintegrated.com
+maxthon.com
 mbamupdates.com
 mbed.com
 mchost.guru
@@ -1038,6 +1043,7 @@ pandasecurity.com
 paraswap.io
 parsec.app
 parts-express.com
+pathofdiablo.com
 pcbway.com
 pcgamesn.com
 pcmag.com
