@@ -44,8 +44,10 @@ amazfitwatchfaces.com
 amazon.com
 amd.com
 analog.com
+andrevi.ch
 angryemailtranslator.com
 annimon.com
+ansible.com
 ansys.com
 anthropic.com
 anythingllm.com
@@ -62,6 +64,7 @@ atwiki.jp
 augmentcode.com
 auth0.com
 autodesk.com
+autodesk.net
 av-connection.com
 avcdn.net
 azureedge.net
@@ -93,6 +96,7 @@ cambiumnetworks.com
 canva-apps.com
 capacitorjs.com
 capcut.com
+cdn-telegram.org
 cdn77.com
 cdnbunny.org
 cdnjs.cloudflare.com
@@ -121,6 +125,7 @@ cloud.com
 cloudflare-dns.com
 cloudflare-ech.com
 cloudflareclient.com
+cloudns.net
 cmems-du.eu
 cocalc.com
 codebrowser.dev
@@ -153,6 +158,7 @@ designify.com
 devart.com
 devexpress.com
 devops.com
+diabrowser.com
 dice.com
 dickssportinggoods.com
 diffblue.com
@@ -178,6 +184,7 @@ duckduckgo.com
 dyson.com
 dyson.nl
 dyson.se
+easydmarc.com
 easyjet.com
 ejayshop.com
 elastic.co
@@ -244,6 +251,7 @@ gost.run
 gov.ua
 grafana.com
 grafana.net
+graph.org
 grazie.ai
 greasyfork.org
 grok.com
@@ -314,6 +322,7 @@ l.google.com
 langdock.com
 launchdarkly.com
 ldoceonline.com
+legra.ph
 leica-geosystems.com
 lenso.ai
 lightburnsoftware.com
@@ -329,6 +338,7 @@ macvendors.com
 malw.link
 malwarebytes.com
 malwarebytes.org
+manus.im
 matrix.org
 mattermost.com
 max.com
@@ -339,6 +349,7 @@ mbed.com
 mchost.guru
 mdns.mcast.net
 meest-shop.com
+mega.nz
 megogo.net
 meraki.com
 meshcapade.com
@@ -346,6 +357,7 @@ meta.com
 metademolab.com
 metopera.org
 michaelkors.global
+microcenter.com
 microchip.com
 militarnyi.com
 moneypuck.com
@@ -362,6 +374,7 @@ mxlinux.org
 myfonts.com
 myprepaidcenter.com
 nba.com
+ndi.tv
 nel.cloudflare.com
 netcraft.com
 netflix.com
@@ -394,6 +407,7 @@ onshape.com
 open-meteo.com
 openai.com
 openculture.com
+openh264.org
 openstreetmap.org
 oracle.com
 oraclecloud.com
@@ -415,6 +429,7 @@ peter-tanner.com
 philscomputerlab.com
 phishtank.com
 photonengine.com
+picoxr.com
 pimeyes.com
 pinata.cloud
 plugin-alliance.com
@@ -497,6 +512,7 @@ softpedia.com
 solarwinds.com
 sophos.com
 sora.com
+soundcloud.cloud
 speedtest.net
 spiceworks.com
 spiegel.de
@@ -519,19 +535,30 @@ swagger.io
 syncfusion.com
 sysdig.com
 systemtek.co.uk
+t.me
 t3.chat
 tab.digital
 tableau.com
 tailscale.com
 target.com
 tcp-udp-ports.com
+tdesktop.com
 te.com
 teamviewer.com
+telega.one
+telegra.ph
+telegram.com
+telegram.dog
+telegram.me
+telegram.org
+telegram.space
+telesco.pe
 templatemonster.com
 tenable.com
 terraform.io
 teslasoft.org
 textbin.net
+tg.dev
 theaudiodb.com
 themoviedb.org
 thesassway.com
@@ -560,6 +587,7 @@ ttvnw.net
 ttwstatic.com
 tuxcare.com
 tvn24.pl
+tx.me
 ubi.com
 ubnt.com
 ubuntuhandbook.org
@@ -601,6 +629,8 @@ webscraper.io
 websense.com
 wellfound.com
 wetransfer.com
+whatsapp.com
+whatsapp.net
 whispersystems.org
 whoer.net
 whotracks.me
@@ -685,8 +715,10 @@ amazfitwatchfaces.com
 amazon.com
 amd.com
 analog.com
+andrevi.ch
 angryemailtranslator.com
 annimon.com
+ansible.com
 ansys.com
 anthropic.com
 anythingllm.com
@@ -703,6 +735,7 @@ atwiki.jp
 augmentcode.com
 auth0.com
 autodesk.com
+autodesk.net
 av-connection.com
 avcdn.net
 azureedge.net
@@ -734,6 +767,7 @@ cambiumnetworks.com
 canva-apps.com
 capacitorjs.com
 capcut.com
+cdn-telegram.org
 cdn77.com
 cdnbunny.org
 cdnjs.cloudflare.com
@@ -762,6 +796,7 @@ cloud.com
 cloudflare-dns.com
 cloudflare-ech.com
 cloudflareclient.com
+cloudns.net
 cmems-du.eu
 cocalc.com
 codebrowser.dev
@@ -794,6 +829,7 @@ designify.com
 devart.com
 devexpress.com
 devops.com
+diabrowser.com
 dice.com
 dickssportinggoods.com
 diffblue.com
@@ -819,6 +855,7 @@ duckduckgo.com
 dyson.com
 dyson.nl
 dyson.se
+easydmarc.com
 easyjet.com
 ejayshop.com
 elastic.co
@@ -885,6 +922,7 @@ gost.run
 gov.ua
 grafana.com
 grafana.net
+graph.org
 grazie.ai
 greasyfork.org
 grok.com
@@ -955,6 +993,7 @@ l.google.com
 langdock.com
 launchdarkly.com
 ldoceonline.com
+legra.ph
 leica-geosystems.com
 lenso.ai
 lightburnsoftware.com
@@ -970,6 +1009,7 @@ macvendors.com
 malw.link
 malwarebytes.com
 malwarebytes.org
+manus.im
 matrix.org
 mattermost.com
 max.com
@@ -980,6 +1020,7 @@ mbed.com
 mchost.guru
 mdns.mcast.net
 meest-shop.com
+mega.nz
 megogo.net
 meraki.com
 meshcapade.com
@@ -987,6 +1028,7 @@ meta.com
 metademolab.com
 metopera.org
 michaelkors.global
+microcenter.com
 microchip.com
 militarnyi.com
 moneypuck.com
@@ -1003,6 +1045,7 @@ mxlinux.org
 myfonts.com
 myprepaidcenter.com
 nba.com
+ndi.tv
 nel.cloudflare.com
 netcraft.com
 netflix.com
@@ -1035,6 +1078,7 @@ onshape.com
 open-meteo.com
 openai.com
 openculture.com
+openh264.org
 openstreetmap.org
 oracle.com
 oraclecloud.com
@@ -1056,6 +1100,7 @@ peter-tanner.com
 philscomputerlab.com
 phishtank.com
 photonengine.com
+picoxr.com
 pimeyes.com
 pinata.cloud
 plugin-alliance.com
@@ -1138,6 +1183,7 @@ softpedia.com
 solarwinds.com
 sophos.com
 sora.com
+soundcloud.cloud
 speedtest.net
 spiceworks.com
 spiegel.de
@@ -1160,19 +1206,30 @@ swagger.io
 syncfusion.com
 sysdig.com
 systemtek.co.uk
+t.me
 t3.chat
 tab.digital
 tableau.com
 tailscale.com
 target.com
 tcp-udp-ports.com
+tdesktop.com
 te.com
 teamviewer.com
+telega.one
+telegra.ph
+telegram.com
+telegram.dog
+telegram.me
+telegram.org
+telegram.space
+telesco.pe
 templatemonster.com
 tenable.com
 terraform.io
 teslasoft.org
 textbin.net
+tg.dev
 theaudiodb.com
 themoviedb.org
 thesassway.com
@@ -1201,6 +1258,7 @@ ttvnw.net
 ttwstatic.com
 tuxcare.com
 tvn24.pl
+tx.me
 ubi.com
 ubnt.com
 ubuntuhandbook.org
@@ -1242,6 +1300,8 @@ webscraper.io
 websense.com
 wellfound.com
 wetransfer.com
+whatsapp.com
+whatsapp.net
 whispersystems.org
 whoer.net
 whotracks.me
