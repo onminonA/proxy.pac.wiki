@@ -506,6 +506,7 @@ skyshowtime.com
 slideshare.net
 slow.pics
 smartbear.com
+snapchat.com
 snort.org
 soapui.org
 softpedia.com
@@ -1177,6 +1178,7 @@ skyshowtime.com
 slideshare.net
 slow.pics
 smartbear.com
+snapchat.com
 snort.org
 soapui.org
 softpedia.com
