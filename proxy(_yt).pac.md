@@ -58,6 +58,7 @@ appcensorship.org
 applecensorship.com
 archive.org
 arkoselabs.com
+asus.com
 atl-paas.net
 atlassian.com
 atwiki.jp
@@ -78,6 +79,7 @@ bingapis.com
 bitnami.com
 blackfriday.com
 blizzardwatch.com
+blockedin.org
 bluesky-soft.com
 blur.io
 boosteroid.com
@@ -138,6 +140,7 @@ copernicus.eu
 copilot.microsoft.com
 corsair.com
 cpu-monkey.com
+crl.sectigo.com
 crowdstrike.com
 crunchbase.com
 crunchyroll.com
@@ -162,6 +165,7 @@ diabrowser.com
 dice.com
 dickssportinggoods.com
 diffblue.com
+difmark.com
 digikey.com
 discord.com
 discord.gg
@@ -169,6 +173,8 @@ discord.media
 discordapp.com
 discordapp.net
 discordcdn.com
+discourse-cdn.com
+discourse.group
 disctech.com
 distrowatch.com
 dnb.com
@@ -227,6 +233,7 @@ g2a.com
 g711.org
 gambody.com
 game.co.uk
+gamersgate.com
 gamestop.com
 gemini.google.com
 genspark.ai
@@ -254,6 +261,7 @@ grafana.net
 graph.org
 grazie.ai
 greasyfork.org
+greenmangaming.com
 grok.com
 groq.com
 groupon.com
@@ -274,6 +282,7 @@ home-connect.cn
 home-connect.com
 howtouselinux.com
 hpe.com
+hrkgame.com
 humblebundle.com
 hume.ai
 hybrid-analysis.com
@@ -285,6 +294,7 @@ idtech.services
 iherb.com
 ikea.com
 imagecache365.com
+img-s-msn-com.akamaized.net
 imgix.net
 imgxclub.com
 imo.me
@@ -497,6 +507,7 @@ shiksha.com
 showtime.com
 siemens.com
 signal.art
+signal.group
 signal.org
 signalusers.org
 simgbb.com
@@ -641,6 +652,7 @@ windguru.cz
 wise.com
 withgoogle.com
 wixmp.com
+wizard.samsungsemi.com
 wk.cz
 wonderclub.com
 workos.com
@@ -731,6 +743,7 @@ appcensorship.org
 applecensorship.com
 archive.org
 arkoselabs.com
+asus.com
 atl-paas.net
 atlassian.com
 atwiki.jp
@@ -751,6 +764,7 @@ bingapis.com
 bitnami.com
 blackfriday.com
 blizzardwatch.com
+blockedin.org
 bluesky-soft.com
 blur.io
 boosteroid.com
@@ -811,6 +825,7 @@ copernicus.eu
 copilot.microsoft.com
 corsair.com
 cpu-monkey.com
+crl.sectigo.com
 crowdstrike.com
 crunchbase.com
 crunchyroll.com
@@ -835,6 +850,7 @@ diabrowser.com
 dice.com
 dickssportinggoods.com
 diffblue.com
+difmark.com
 digikey.com
 discord.com
 discord.gg
@@ -842,6 +858,8 @@ discord.media
 discordapp.com
 discordapp.net
 discordcdn.com
+discourse-cdn.com
+discourse.group
 disctech.com
 distrowatch.com
 dnb.com
@@ -900,6 +918,7 @@ g2a.com
 g711.org
 gambody.com
 game.co.uk
+gamersgate.com
 gamestop.com
 gemini.google.com
 genspark.ai
@@ -927,6 +946,7 @@ grafana.net
 graph.org
 grazie.ai
 greasyfork.org
+greenmangaming.com
 grok.com
 groq.com
 groupon.com
@@ -947,6 +967,7 @@ home-connect.cn
 home-connect.com
 howtouselinux.com
 hpe.com
+hrkgame.com
 humblebundle.com
 hume.ai
 hybrid-analysis.com
@@ -958,6 +979,7 @@ idtech.services
 iherb.com
 ikea.com
 imagecache365.com
+img-s-msn-com.akamaized.net
 imgix.net
 imgxclub.com
 imo.me
@@ -1170,6 +1192,7 @@ shiksha.com
 showtime.com
 siemens.com
 signal.art
+signal.group
 signal.org
 signalusers.org
 simgbb.com
@@ -1314,6 +1337,7 @@ windguru.cz
 wise.com
 withgoogle.com
 wixmp.com
+wizard.samsungsemi.com
 wk.cz
 wonderclub.com
 workos.com
