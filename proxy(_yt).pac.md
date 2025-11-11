@@ -592,6 +592,7 @@ timberland.com
 tmdb.org
 tommy.com
 torrindex.net
+tox.chat
 trae.ai
 tria.ge
 trionworlds.com
@@ -624,8 +625,10 @@ vectorworks.net
 veeam.com
 veritas.com
 viber.com
+vimeocdn.com
 viperatech.com
 vmware.com
+volet.com
 vpngate.net
 vpnunlimited.com
 vyos.io
@@ -1277,6 +1280,7 @@ timberland.com
 tmdb.org
 tommy.com
 torrindex.net
+tox.chat
 trae.ai
 tria.ge
 trionworlds.com
@@ -1309,8 +1313,10 @@ vectorworks.net
 veeam.com
 veritas.com
 viber.com
+vimeocdn.com
 viperatech.com
 vmware.com
+volet.com
 vpngate.net
 vpnunlimited.com
 vyos.io
