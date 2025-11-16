@@ -8,7 +8,7 @@
 
 Должен быть установлен локальный прокcи (127.0.0.1 порт 1080).
 
-* **"Настройки"** -> **"Основные"** -> прокрутить вниз до **"Настройки сети"** -> **"Настроить"** -> выбрать параметр **"URL автоматической настройки прокси"** -> вставить URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac или https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_yt.pac (для проксирования видеопотока YouTube) -> **"OK"**.
+* **"Настройки"** -> **"Основные"** -> прокрутить вниз до **"Настройки сети"** -> **"Настроить"** -> выбрать параметр **"URL автоматической настройки прокси"** -> вставить URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_without_domains.pac -> **"OK"**.
 
 <br>
 
@@ -30,7 +30,7 @@
 
 #### Для Windows 10 ([для Windows 11](https://github.com/onminonA/proxy.pac/wiki/#%D0%B4%D0%BB%D1%8F-windows-11-%D0%B4%D0%BB%D1%8F-windows-10)):
 
-* **"Параметры"** -> **"Сеть и Интернет"** -> **"Прокси-сервер"** -> _**включить**_ параметр **"Использовать сценарий настройки"** -> в поле **"Адрес сценария"** вставить URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac или https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_yt.pac (для проксирования видеопотока YouTube) -> **"Сохранить"**. 
+* **"Параметры"** -> **"Сеть и Интернет"** -> **"Прокси-сервер"** -> _**включить**_ параметр **"Использовать сценарий настройки"** -> в поле **"Адрес сценария"** вставить URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_without_domains.pac -> **"Сохранить"**. 
 
 <br>
 
@@ -40,7 +40,7 @@
 
 #### Для Windows 11 ([для Windows 10](https://github.com/onminonA/proxy.pac/wiki/#%D0%B4%D0%BB%D1%8F-windows-10-%D0%B4%D0%BB%D1%8F-windows-11)):
 
-* **"Параметры"** -> **"Сеть и Интернет"** -> **"Прокси-сервер"** -> в пункте **"Использовать сценарий настройки"** выбрать **"Настройка"** -> _**включить**_ параметр **"Использовать сценарий настройки"** -> в поле **"Адрес сценария"** вставить URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac или https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_yt.pac (для проксирования видеопотока YouTube) -> **"Сохранить"**.
+* **"Параметры"** -> **"Сеть и Интернет"** -> **"Прокси-сервер"** -> в пункте **"Использовать сценарий настройки"** выбрать **"Настройка"** -> _**включить**_ параметр **"Использовать сценарий настройки"** -> в поле **"Адрес сценария"** вставить URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_without_domains.pac -> **"Сохранить"**.
 
 <br>
 
@@ -62,7 +62,7 @@
 
 <br>
 
-* В трее нажать правой кнопкой мыши на Shadowsocks -> **"Сценарий настройки (PAC)"** -> выбрать **"Редактировать URL удаленного PAC..."** -> вставить URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac или https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_yt.pac (для проксирования видеопотока YouTube) -> **"OK"**.
+* В трее нажать правой кнопкой мыши на Shadowsocks -> **"Сценарий настройки (PAC)"** -> выбрать **"Редактировать URL удаленного PAC..."** -> вставить URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_without_domains.pac -> **"OK"**.
 
 ![Shadowsocks1](https://github.com/onminonA/proxy.pac/assets/162370565/a562a1e0-e5c6-4547-8338-fadd8fb43a80)
 
@@ -96,7 +96,7 @@
 
 Need installed local proxy (127.0.0.1 port 1080).
 
-* **"Settings"** -> **"General"** -> scroll down to **"Network Settings"** -> **"Settings"** -> choose the parameter **"Automatic proxy configuration URL"** -> paste URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac or https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_yt.pac (for proxying the YouTube video stream) -> **"OK"**.
+* **"Settings"** -> **"General"** -> scroll down to **"Network Settings"** -> **"Settings"** -> choose the parameter **"Automatic proxy configuration URL"** -> paste URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_without_domains.pac -> **"OK"**.
 
 <br>
 
@@ -118,7 +118,7 @@ Need installed local proxy (127.0.0.1 port 1080).
 
 #### For Windows 10 ([for Windows 11](https://github.com/onminonA/proxy.pac/wiki/#for-windows-11-for-windows-10)):
 
-* **"Settings"** -> **"Network & Internet"** -> **"Proxy"** -> **"Use setup script"** parameter _**On**_ -> to the line **"Script address"** paste URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac or https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_yt.pac (for proxying the YouTube video stream) -> **"Save"**. 
+* **"Settings"** -> **"Network & Internet"** -> **"Proxy"** -> **"Use setup script"** parameter _**On**_ -> to the line **"Script address"** paste URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_without_domains.pac -> **"Save"**. 
 
 <br>
 
@@ -129,7 +129,7 @@ Need installed local proxy (127.0.0.1 port 1080).
 
 #### For Windows 11 ([for Windows 10](https://github.com/onminonA/proxy.pac/wiki/#for-windows-10-for-windows-11)):
 
-* **"Settings"** -> **"Network & Internet"** -> **"Proxy"** -> in item **"Use setup script"** choose **"Set up"** -> **"Use setup script"** parameter _**On**_ -> to the line **"Script address"** paste URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac or https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_yt.pac (for proxying the YouTube video stream) -> **"Save"**.
+* **"Settings"** -> **"Network & Internet"** -> **"Proxy"** -> in item **"Use setup script"** choose **"Set up"** -> **"Use setup script"** parameter _**On**_ -> to the line **"Script address"** paste URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_without_domains.pac -> **"Save"**.
 
 <br>
 
@@ -151,7 +151,7 @@ It works.
 
 <br>
 
-* In tray click right button mouse on Shadowsocks -> **"PAC"** -> choose **"Edit Online PAC URL..."** -> paste URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac or https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_yt.pac (for proxying the YouTube video stream) -> **"OK"**.
+* In tray click right button mouse on Shadowsocks -> **"PAC"** -> choose **"Edit Online PAC URL..."** -> paste URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_without_domains.pac -> **"OK"**.
 
 ![Shadowsocks5](https://github.com/onminonA/proxy.pac/assets/162370565/fe709d41-125c-4661-ae55-24249789b8d3)
 
