@@ -14,6 +14,7 @@
 
 <img width="751" height="813" alt="firefox" src="https://github.com/user-attachments/assets/a784297b-23f2-41c5-a864-504ec4e1ca52" />
 
+
 <br>
 
 Это работает.
@@ -65,7 +66,6 @@
 * В трее нажать правой кнопкой мыши на Shadowsocks -> **"Сценарий настройки (PAC)"** -> выбрать **"Редактировать URL удаленного PAC..."** -> вставить URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_without_domains.pac -> **"OK"**.
 
 <img width="353" height="150" alt="shadowsocks2" src="https://github.com/user-attachments/assets/b261b6ea-0ac5-43f7-9c2f-9ef2f94c1428" />
-
 
 <br>
 
