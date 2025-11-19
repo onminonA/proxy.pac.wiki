@@ -13,8 +13,7 @@
 <br>
 
 <img width="751" height="813" alt="firefox" src="https://github.com/user-attachments/assets/a784297b-23f2-41c5-a864-504ec4e1ca52" />
-
-
+<br>
 <br>
 
 Это работает.
@@ -36,7 +35,11 @@
 <br>
 
 ![MS_System_Proxy](https://github.com/user-attachments/assets/e5ef9bb7-693e-47c5-8749-61875154c020)
+<br>
 
+Это работает.
+
+<br>
 <br>
 
 #### Для Windows 11 ([для Windows 10](https://github.com/onminonA/proxy.pac/wiki/#%D0%B4%D0%BB%D1%8F-windows-10-%D0%B4%D0%BB%D1%8F-windows-11)):
@@ -46,7 +49,7 @@
 <br>
 
 <img width="804" height="712" alt="win11" src="https://github.com/user-attachments/assets/be814e5a-a824-4e38-b814-25c75aad8979" />
-
+<br>
 <br>
 
 Это работает.
@@ -72,8 +75,6 @@
 * В трее нажать правой кнопкой мыши на Shadowsocks -> **"Системный прокси-сервер"** -> выбрать **"Сценарий настройки (PAC)"**.
 
 ![Shadowsocks3](https://github.com/onminonA/proxy.pac/assets/162370565/7931da15-5a62-4ca7-a8da-abfb6248bd0d)
-
-<br>
 
 Это работает.
 
@@ -102,7 +103,7 @@ Need installed local proxy (127.0.0.1 port 1080).
 <br>
 
 <img width="751" height="813" alt="firefox_2" src="https://github.com/user-attachments/assets/60c7ecca-858b-40cf-aa7f-e06dfc811b01" />
-
+<br>
 <br>
 
 It works.
@@ -124,6 +125,9 @@ Need installed local proxy (127.0.0.1 port 1080).
 <br>
 
 ![MS_System_Proxy2](https://github.com/user-attachments/assets/2e3399af-2e07-40a4-bb26-19fb3f848d69)
+<br>
+
+It works.
 
 <br>
 
@@ -135,7 +139,7 @@ Need installed local proxy (127.0.0.1 port 1080).
 <br>
 
 <img width="804" height="712" alt="win11_2" src="https://github.com/user-attachments/assets/7681e501-01b0-4c54-ae12-7081b91807fa" />
-
+<br>
 <br>
 
 It works.
@@ -162,8 +166,6 @@ It works.
 * In tray click right button mouse on Shadowsocks -> **"System Proxy"** -> choose **"PAC"**.
 
 ![Shadowsocks6](https://github.com/onminonA/proxy.pac/assets/162370565/66a697c9-4451-460d-899e-b5093c7540b4)
-
-<br>
 
 It works.
 
