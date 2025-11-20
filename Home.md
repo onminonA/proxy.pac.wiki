@@ -73,6 +73,7 @@
 * В трее нажать правой кнопкой мыши на Shadowsocks -> **"Системный прокси-сервер"** -> выбрать **"Сценарий настройки (PAC)"**.
 
 ![Shadowsocks3](https://github.com/onminonA/proxy.pac/assets/162370565/7931da15-5a62-4ca7-a8da-abfb6248bd0d)
+<br>
 
 Это работает.
 
@@ -161,6 +162,7 @@ It works.
 * In tray click right button mouse on Shadowsocks -> **"System Proxy"** -> choose **"PAC"**.
 
 ![Shadowsocks6](https://github.com/onminonA/proxy.pac/assets/162370565/66a697c9-4451-460d-899e-b5093c7540b4)
+<br>
 
 It works.
 
