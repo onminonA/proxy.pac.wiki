@@ -13,7 +13,6 @@
 <br>
 
 ![Firefox_ru](https://github.com/user-attachments/assets/58b45c81-ee83-4fe3-b129-7381a5b83005)
-
 <br>
 
 Это работает.
@@ -102,7 +101,6 @@ Need installed local proxy (127.0.0.1 port 1080).
 <br>
 
 ![Firefox_en](https://github.com/user-attachments/assets/31832eb5-0c3d-421e-9fc3-1f3cfb5bf7c4)
-
 <br>
 
 It works.
