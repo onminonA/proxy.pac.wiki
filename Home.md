@@ -12,8 +12,8 @@
 
 <br>
 
-<img width="751" height="813" alt="firefox" src="https://github.com/user-attachments/assets/a784297b-23f2-41c5-a864-504ec4e1ca52" />
-<br>
+![Firefox_ru](https://github.com/user-attachments/assets/58b45c81-ee83-4fe3-b129-7381a5b83005)
+
 <br>
 
 Это работает.
@@ -48,8 +48,7 @@
 
 <br>
 
-<img width="804" height="712" alt="win11" src="https://github.com/user-attachments/assets/be814e5a-a824-4e38-b814-25c75aad8979" />
-<br>
+![Win11ru](https://github.com/user-attachments/assets/de8087e9-14c3-41ce-be47-e03010377751)
 <br>
 
 Это работает.
@@ -68,7 +67,7 @@
 
 * В трее нажать правой кнопкой мыши на Shadowsocks -> **"Сценарий настройки (PAC)"** -> выбрать **"Редактировать URL удаленного PAC..."** -> вставить URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_without_domains.pac -> **"OK"**.
 
-<img width="353" height="150" alt="shadowsocks2" src="https://github.com/user-attachments/assets/b261b6ea-0ac5-43f7-9c2f-9ef2f94c1428" />
+![Shadowsocks2](https://github.com/user-attachments/assets/d8c60a3a-c983-43d1-8243-16396b0978c9)
 
 <br>
 
@@ -102,8 +101,8 @@ Need installed local proxy (127.0.0.1 port 1080).
 
 <br>
 
-<img width="751" height="813" alt="firefox_2" src="https://github.com/user-attachments/assets/60c7ecca-858b-40cf-aa7f-e06dfc811b01" />
-<br>
+![Firefox_en](https://github.com/user-attachments/assets/31832eb5-0c3d-421e-9fc3-1f3cfb5bf7c4)
+
 <br>
 
 It works.
@@ -138,8 +137,7 @@ It works.
 
 <br>
 
-<img width="804" height="712" alt="win11_2" src="https://github.com/user-attachments/assets/7681e501-01b0-4c54-ae12-7081b91807fa" />
-<br>
+![Win11en](https://github.com/user-attachments/assets/745ec876-d2af-4a2c-9ba2-6c3421991482)
 <br>
 
 It works.
@@ -158,8 +156,7 @@ It works.
 
 * In tray click right button mouse on Shadowsocks -> **"PAC"** -> choose **"Edit Online PAC URL..."** -> paste URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_without_domains.pac -> **"OK"**.
 
-<img width="353" height="150" alt="shadowsocks5" src="https://github.com/user-attachments/assets/eef6fdeb-2d44-4867-b18f-c6fa1329db0b" />
-
+![Shadowsocks5](https://github.com/user-attachments/assets/5fa550f7-04b2-41b8-b24a-e8e3c3c5386d)
 
 <br>
 
