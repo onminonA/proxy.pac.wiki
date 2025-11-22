@@ -128,6 +128,7 @@ Need installed local proxy (127.0.0.1 port 1080).
 It works.
 
 <br>
+<br>
 
 
 #### For Windows 11 ([for Windows 10](https://github.com/onminonA/proxy.pac/wiki/#for-windows-10-for-windows-11)):
