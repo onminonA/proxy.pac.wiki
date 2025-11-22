@@ -101,7 +101,7 @@ Need installed local proxy (127.0.0.1 port 1080).
 
 <br>
 
-[Firefox_en](https://github.com/user-attachments/assets/de162dee-b23f-4263-97c9-4a8b9be65aec)
+![Firefox_en](https://github.com/user-attachments/assets/de162dee-b23f-4263-97c9-4a8b9be65aec)
 <br>
 
 It works.
