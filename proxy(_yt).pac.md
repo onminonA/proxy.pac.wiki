@@ -268,6 +268,7 @@ groupon.com
 grouponcdn.com
 gstatic.com
 guilded.gg
+gvt1.com
 habr.com
 haproxy.org
 hashicorp.com
@@ -288,6 +289,7 @@ hume.ai
 hybrid-analysis.com
 hyundainews.com
 iaai.com
+ibb.co
 ibm.com
 icd10data.com
 idtech.services
@@ -311,6 +313,7 @@ intellipaat.com
 intercom.io
 intercomcdn.com
 iperf3serverlist.net
+iplocation.net
 itch.zone
 itv.live
 jabra.com
@@ -350,6 +353,7 @@ malw.link
 malwarebytes.com
 malwarebytes.org
 manus.im
+massgrave.dev
 matrix.org
 mattermost.com
 max.com
@@ -466,6 +470,7 @@ ratatype.com
 raycast-releases.com
 raycast.com
 razer.com
+rbxcdn.com
 readdle.com
 readybot.io
 recraft.ai
@@ -476,6 +481,7 @@ reka.ai
 remove.bg
 resp.app
 reverb.com
+roblox.com
 robware.net
 rsc.cdn77.org
 rsms.me
@@ -553,6 +559,7 @@ t3.chat
 tab.digital
 tableau.com
 tailscale.com
+tampermonkey.net
 target.com
 tcp-udp-ports.com
 tdesktop.com
@@ -632,6 +639,7 @@ volet.com
 vpngate.net
 vpnunlimited.com
 vyos.io
+wa.me
 wakanim.tv
 walletconnect.com
 walmart.com
@@ -956,6 +964,7 @@ groupon.com
 grouponcdn.com
 gstatic.com
 guilded.gg
+gvt1.com
 habr.com
 haproxy.org
 hashicorp.com
@@ -976,6 +985,7 @@ hume.ai
 hybrid-analysis.com
 hyundainews.com
 iaai.com
+ibb.co
 ibm.com
 icd10data.com
 idtech.services
@@ -999,6 +1009,7 @@ intellipaat.com
 intercom.io
 intercomcdn.com
 iperf3serverlist.net
+iplocation.net
 itch.zone
 itv.live
 jabra.com
@@ -1038,6 +1049,7 @@ malw.link
 malwarebytes.com
 malwarebytes.org
 manus.im
+massgrave.dev
 matrix.org
 mattermost.com
 max.com
@@ -1154,6 +1166,7 @@ ratatype.com
 raycast-releases.com
 raycast.com
 razer.com
+rbxcdn.com
 readdle.com
 readybot.io
 recraft.ai
@@ -1164,6 +1177,7 @@ reka.ai
 remove.bg
 resp.app
 reverb.com
+roblox.com
 robware.net
 rsc.cdn77.org
 rsms.me
@@ -1241,6 +1255,7 @@ t3.chat
 tab.digital
 tableau.com
 tailscale.com
+tampermonkey.net
 target.com
 tcp-udp-ports.com
 tdesktop.com
@@ -1320,6 +1335,7 @@ volet.com
 vpngate.net
 vpnunlimited.com
 vyos.io
+wa.me
 wakanim.tv
 walletconnect.com
 walmart.com
