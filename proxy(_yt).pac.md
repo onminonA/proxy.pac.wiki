@@ -525,6 +525,7 @@ slideshare.net
 slow.pics
 smartbear.com
 snapchat.com
+sndcdn.com
 snort.org
 soapui.org
 softpedia.com
@@ -532,6 +533,7 @@ solarwinds.com
 sophos.com
 sora.com
 soundcloud.cloud
+soundcloud.com
 speedtest.net
 spiceworks.com
 spiegel.de
@@ -1221,6 +1223,7 @@ slideshare.net
 slow.pics
 smartbear.com
 snapchat.com
+sndcdn.com
 snort.org
 soapui.org
 softpedia.com
@@ -1228,6 +1231,7 @@ solarwinds.com
 sophos.com
 sora.com
 soundcloud.cloud
+soundcloud.com
 speedtest.net
 spiceworks.com
 spiegel.de
