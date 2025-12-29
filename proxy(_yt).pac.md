@@ -12,6 +12,7 @@
 8chan.moe
 9to5linux.com
 aaplimg.com
+accrescent.app
 activestate.com
 acurapartswarehouse.com
 adafruit.com
@@ -73,6 +74,7 @@ bacch.com
 battle.net
 bbc.co.uk
 beacon3d.com
+bemyeyes.com
 bestbuy.com
 bid.cars
 bingapis.com
@@ -121,6 +123,7 @@ citrix.com
 clamav.net
 clarabridge.net
 claude.ai
+claude.com
 clevelandclinic.org
 clickup.com
 cloud.com
@@ -375,6 +378,7 @@ michaelkors.global
 microcenter.com
 microchip.com
 militarnyi.com
+mint.com
 moneypuck.com
 mongodb.com
 mongodb.net
@@ -393,6 +397,7 @@ ndi.tv
 nel.cloudflare.com
 netcraft.com
 netflix.com
+neuesbad.de
 nextcloud.com
 nextdns.io
 ngrok.com
@@ -439,6 +444,7 @@ pcbway.com
 pcgamesn.com
 pcmag.com
 pdq.com
+pepephone.com
 perforce.com
 peter-tanner.com
 philscomputerlab.com
@@ -606,6 +612,7 @@ trae.ai
 tria.ge
 trionworlds.com
 truthsocial.com
+tsheets.com
 ttvnw.net
 ttwstatic.com
 tuxcare.com
@@ -710,6 +717,7 @@ Hosts added to the PAC file, in addition to the data from the [RKN](https://en.w
 8chan.moe
 9to5linux.com
 aaplimg.com
+accrescent.app
 activestate.com
 acurapartswarehouse.com
 adafruit.com
@@ -771,6 +779,7 @@ bacch.com
 battle.net
 bbc.co.uk
 beacon3d.com
+bemyeyes.com
 bestbuy.com
 bid.cars
 bingapis.com
@@ -819,6 +828,7 @@ citrix.com
 clamav.net
 clarabridge.net
 claude.ai
+claude.com
 clevelandclinic.org
 clickup.com
 cloud.com
@@ -1073,6 +1083,7 @@ michaelkors.global
 microcenter.com
 microchip.com
 militarnyi.com
+mint.com
 moneypuck.com
 mongodb.com
 mongodb.net
@@ -1091,6 +1102,7 @@ ndi.tv
 nel.cloudflare.com
 netcraft.com
 netflix.com
+neuesbad.de
 nextcloud.com
 nextdns.io
 ngrok.com
@@ -1137,6 +1149,7 @@ pcbway.com
 pcgamesn.com
 pcmag.com
 pdq.com
+pepephone.com
 perforce.com
 peter-tanner.com
 philscomputerlab.com
@@ -1304,6 +1317,7 @@ trae.ai
 tria.ge
 trionworlds.com
 truthsocial.com
+tsheets.com
 ttvnw.net
 ttwstatic.com
 tuxcare.com
