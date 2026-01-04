@@ -573,6 +573,7 @@ tcp-udp-ports.com
 tdesktop.com
 te.com
 teamviewer.com
+technobezz.com
 telega.one
 telegra.ph
 telegram.com
@@ -1278,6 +1279,7 @@ tcp-udp-ports.com
 tdesktop.com
 te.com
 teamviewer.com
+technobezz.com
 telega.one
 telegra.ph
 telegram.com
