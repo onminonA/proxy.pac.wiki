@@ -163,6 +163,7 @@ dellcdn.com
 designify.com
 devart.com
 devexpress.com
+devicespecifications.com
 devops.com
 diabrowser.com
 dice.com
@@ -869,6 +870,7 @@ dellcdn.com
 designify.com
 devart.com
 devexpress.com
+devicespecifications.com
 devops.com
 diabrowser.com
 dice.com
