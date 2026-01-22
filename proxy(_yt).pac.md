@@ -235,6 +235,7 @@ fujitsu.com
 futurelearn.com
 g2a.com
 g711.org
+gallerycdn.vsassets.io
 gambody.com
 game.co.uk
 gamersgate.com
@@ -942,6 +943,7 @@ fujitsu.com
 futurelearn.com
 g2a.com
 g711.org
+gallerycdn.vsassets.io
 gambody.com
 game.co.uk
 gamersgate.com
