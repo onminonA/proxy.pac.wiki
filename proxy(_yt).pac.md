@@ -215,6 +215,7 @@ fast.com
 fastflux.ai
 fastspring.com
 faz.net
+fiercepc.co.uk
 findagrave.com
 flexpool.io
 flourish.studio
@@ -426,6 +427,7 @@ omv-extras.org
 one.one.one.one
 onfastspring.com
 onshape.com
+ooni.org
 open-meteo.com
 openai.com
 openculture.com
@@ -436,6 +438,7 @@ oraclecloud.com
 ostechnix.com
 ottg.app
 outflank.nl
+packages.unity.com
 padi.com
 pandasecurity.com
 paraswap.io
@@ -660,6 +663,7 @@ watchguard.com
 wdfiles.com
 we.tl
 weather.com
+webcompat.com
 webex.com
 webscraper.io
 websense.com
@@ -923,6 +927,7 @@ fast.com
 fastflux.ai
 fastspring.com
 faz.net
+fiercepc.co.uk
 findagrave.com
 flexpool.io
 flourish.studio
@@ -1134,6 +1139,7 @@ omv-extras.org
 one.one.one.one
 onfastspring.com
 onshape.com
+ooni.org
 open-meteo.com
 openai.com
 openculture.com
@@ -1144,6 +1150,7 @@ oraclecloud.com
 ostechnix.com
 ottg.app
 outflank.nl
+packages.unity.com
 padi.com
 pandasecurity.com
 paraswap.io
@@ -1368,6 +1375,7 @@ watchguard.com
 wdfiles.com
 we.tl
 weather.com
+webcompat.com
 webex.com
 webscraper.io
 websense.com
