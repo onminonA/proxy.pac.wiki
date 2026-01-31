@@ -191,6 +191,7 @@ docker.io
 doh.opendns.com
 doompdf.dev
 duckduckgo.com
+dynu.com
 dyson.com
 dyson.nl
 dyson.se
@@ -285,6 +286,7 @@ hbomax.com
 healthline.com
 hetzner.com
 hex-rays.com
+hivemoderation.com
 home-connect.cn
 home-connect.com
 howtouselinux.com
@@ -461,6 +463,7 @@ pinata.cloud
 plugin-alliance.com
 pluralsight.com
 pny.com
+polygon.com
 prnt.sc
 promods.net
 proxyscrape.com
@@ -594,6 +597,7 @@ teslasoft.org
 textbin.net
 tg.dev
 theaudiodb.com
+thehive.ai
 themoviedb.org
 thesassway.com
 theyseeyourphotos.com
@@ -903,6 +907,7 @@ docker.io
 doh.opendns.com
 doompdf.dev
 duckduckgo.com
+dynu.com
 dyson.com
 dyson.nl
 dyson.se
@@ -997,6 +1002,7 @@ hbomax.com
 healthline.com
 hetzner.com
 hex-rays.com
+hivemoderation.com
 home-connect.cn
 home-connect.com
 howtouselinux.com
@@ -1173,6 +1179,7 @@ pinata.cloud
 plugin-alliance.com
 pluralsight.com
 pny.com
+polygon.com
 prnt.sc
 promods.net
 proxyscrape.com
@@ -1306,6 +1313,7 @@ teslasoft.org
 textbin.net
 tg.dev
 theaudiodb.com
+thehive.ai
 themoviedb.org
 thesassway.com
 theyseeyourphotos.com
