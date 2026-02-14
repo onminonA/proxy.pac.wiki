@@ -1,4 +1,4 @@
-# RU - [EN](https://github.com/onminonA/proxy.pac/wiki/#en---ru)
+# RU - [EN](https://github.com/onminonA/proxy.pac/wiki#en---ru)
 
 ## Как использовать PAC-файл.
 
@@ -27,7 +27,7 @@
 Должен быть установлен локальный прокcи (127.0.0.1 порт 1080).
 > Маршрутизация трафика по каналам применяется для всей системы и установленных программ (если в настройках программ не указан иной прокси).
 
-#### Для Windows 10 ([для Windows 11](https://github.com/onminonA/proxy.pac/wiki/#%D0%B4%D0%BB%D1%8F-windows-11-%D0%B4%D0%BB%D1%8F-windows-10)):
+#### Для Windows 10 ([для Windows 11](https://github.com/onminonA/proxy.pac/wiki#%D0%B4%D0%BB%D1%8F-windows-11-%D0%B4%D0%BB%D1%8F-windows-10)):
 
 * **"Параметры"** -> **"Сеть и Интернет"** -> **"Прокси-сервер"** -> _**включить**_ параметр **"Использовать сценарий настройки"** -> в поле **"Адрес сценария"** вставить URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_yt.pac (с проксированием видеопотока YouTube) или https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac -> **"Сохранить"**. 
 
@@ -41,7 +41,7 @@
 <br>
 <br>
 
-#### Для Windows 11 ([для Windows 10](https://github.com/onminonA/proxy.pac/wiki/#%D0%B4%D0%BB%D1%8F-windows-10-%D0%B4%D0%BB%D1%8F-windows-11)):
+#### Для Windows 11 ([для Windows 10](https://github.com/onminonA/proxy.pac/wiki#%D0%B4%D0%BB%D1%8F-windows-10-%D0%B4%D0%BB%D1%8F-windows-11)):
 
 * **"Параметры"** -> **"Сеть и Интернет"** -> **"Прокси-сервер"** -> в пункте **"Использовать сценарий настройки"** выбрать **"Настройка"** -> _**включить**_ параметр **"Использовать сценарий настройки"** -> в поле **"Адрес сценария"** вставить URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_yt.pac (с проксированием видеопотока YouTube) или https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac -> **"Сохранить"**.
 
@@ -87,7 +87,7 @@
 
 
 
-# EN - [RU](https://github.com/onminonA/proxy.pac/wiki/#ru---en)
+# EN - [RU](https://github.com/onminonA/proxy.pac/wiki#ru---en)
 
 ## How to use PAC file.
 
@@ -116,7 +116,7 @@ It works.
 Need installed local proxy (127.0.0.1 port 1080).
 > Routing traffic by channels is used for the entire system and installed applications (unless another proxy is specified in the application settings).
 
-#### For Windows 10 ([for Windows 11](https://github.com/onminonA/proxy.pac/wiki/#for-windows-11-for-windows-10)):
+#### For Windows 10 ([for Windows 11](https://github.com/onminonA/proxy.pac/wiki#for-windows-11-for-windows-10)):
 
 * **"Settings"** -> **"Network & Internet"** -> **"Proxy"** -> **"Use setup script"** parameter _**On**_ -> to the line **"Script address"** paste URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_yt.pac (for proxying the YouTube video stream) or https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac -> **"Save"**. 
 
@@ -131,7 +131,7 @@ It works.
 <br>
 
 
-#### For Windows 11 ([for Windows 10](https://github.com/onminonA/proxy.pac/wiki/#for-windows-10-for-windows-11)):
+#### For Windows 11 ([for Windows 10](https://github.com/onminonA/proxy.pac/wiki#for-windows-10-for-windows-11)):
 
 * **"Settings"** -> **"Network & Internet"** -> **"Proxy"** -> in item **"Use setup script"** choose **"Set up"** -> **"Use setup script"** parameter _**On**_ -> to the line **"Script address"** paste URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_yt.pac (for proxying the YouTube video stream) or https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac -> **"Save"**.
 
