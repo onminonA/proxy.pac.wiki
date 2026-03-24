@@ -246,6 +246,7 @@ gambody.com
 game.co.uk
 gamersgate.com
 gamestop.com
+geeksquad.com
 gemini.google.com
 genspark.ai
 geospy.ai
@@ -361,6 +362,7 @@ lipstickalley.com
 liquidsky.com
 livestream.com
 llamameta.net
+login.microsoftonline.com
 logo.com
 looper.com
 losslessclub.com
@@ -580,6 +582,7 @@ spiegel.de
 splunk.com
 splunkcloud.com
 spotify.com
+spreed.eu
 st.com
 starchart.cc
 startpage.com
@@ -608,6 +611,7 @@ target.com
 tcp-udp-ports.com
 tdesktop.com
 te.com
+teams.microsoft.com
 teamviewer.com
 technobezz.com
 telega.one
@@ -997,6 +1001,7 @@ gambody.com
 game.co.uk
 gamersgate.com
 gamestop.com
+geeksquad.com
 gemini.google.com
 genspark.ai
 geospy.ai
@@ -1112,6 +1117,7 @@ lipstickalley.com
 liquidsky.com
 livestream.com
 llamameta.net
+login.microsoftonline.com
 logo.com
 looper.com
 losslessclub.com
@@ -1331,6 +1337,7 @@ spiegel.de
 splunk.com
 splunkcloud.com
 spotify.com
+spreed.eu
 st.com
 starchart.cc
 startpage.com
@@ -1359,6 +1366,7 @@ target.com
 tcp-udp-ports.com
 tdesktop.com
 te.com
+teams.microsoft.com
 teamviewer.com
 technobezz.com
 telega.one
