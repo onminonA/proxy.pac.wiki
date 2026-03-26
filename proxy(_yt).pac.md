@@ -492,6 +492,7 @@ prss.microsoft.com
 psu.com
 ptc.com
 pump.fun
+pypi.org
 qaweb.dev
 qbittorrent.org
 qcad.org
@@ -1247,6 +1248,7 @@ prss.microsoft.com
 psu.com
 ptc.com
 pump.fun
+pypi.org
 qaweb.dev
 qbittorrent.org
 qcad.org
