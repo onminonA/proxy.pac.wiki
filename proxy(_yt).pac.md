@@ -229,6 +229,7 @@ fluke.com
 formula1.com
 fortiguard.com
 fortinet.com
+fosshub.com
 fotoforensics.com
 foxnews.com
 foxtrot.com.ua
@@ -350,6 +351,7 @@ kowalski7cc.xyz
 kroger.com
 l.google.com
 langdock.com
+last.fm
 launchdarkly.com
 ldoceonline.com
 legra.ph
@@ -985,6 +987,7 @@ fluke.com
 formula1.com
 fortiguard.com
 fortinet.com
+fosshub.com
 fotoforensics.com
 foxnews.com
 foxtrot.com.ua
@@ -1106,6 +1109,7 @@ kowalski7cc.xyz
 kroger.com
 l.google.com
 langdock.com
+last.fm
 launchdarkly.com
 ldoceonline.com
 legra.ph
