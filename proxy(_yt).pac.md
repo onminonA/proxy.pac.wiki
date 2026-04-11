@@ -353,12 +353,8 @@ infineon.com
 informit.com
 infotracer.com
 insanelymac.com
-intel.co.uk
 intel.com
-intel.de
 intel.ru
-intel.se
-intel.sg
 intellij.net
 intellipaat.com
 intercom.io
@@ -1186,12 +1182,8 @@ infineon.com
 informit.com
 infotracer.com
 insanelymac.com
-intel.co.uk
 intel.com
-intel.de
 intel.ru
-intel.se
-intel.sg
 intellij.net
 intellipaat.com
 intercom.io
