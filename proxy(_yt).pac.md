@@ -315,7 +315,6 @@ guilded.gg
 gvt1.com
 habr.com
 haproxy.org
-hashflare.io
 hashicorp.com
 hashkey.com
 hashtap.com
@@ -1145,7 +1144,6 @@ guilded.gg
 gvt1.com
 habr.com
 haproxy.org
-hashflare.io
 hashicorp.com
 hashkey.com
 hashtap.com
