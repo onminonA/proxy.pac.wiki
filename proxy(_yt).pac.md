@@ -386,6 +386,7 @@ l.google.com
 langdock.com
 last.fm
 launchdarkly.com
+launchpad.io
 ldoceonline.com
 lego.com
 legra.ph
@@ -654,6 +655,9 @@ steganos.com
 stereophile.com
 stockx.com
 strava.com
+stripe.com
+stripeassets.com
+stripecdn.com
 studychat.app
 stuff.co.nz
 summerana.com
@@ -1215,6 +1219,7 @@ l.google.com
 langdock.com
 last.fm
 launchdarkly.com
+launchpad.io
 ldoceonline.com
 lego.com
 legra.ph
@@ -1483,6 +1488,9 @@ steganos.com
 stereophile.com
 stockx.com
 strava.com
+stripe.com
+stripeassets.com
+stripecdn.com
 studychat.app
 stuff.co.nz
 summerana.com
