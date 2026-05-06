@@ -107,6 +107,7 @@ broccolionline.jp
 bsky.app
 buf.build
 buymeacoffee.com
+bytesroute.com
 cadence.com
 cambiumnetworks.com
 canon.com
@@ -146,6 +147,7 @@ cloud.com
 cloudflare-dns.com
 cloudflare-ech.com
 cloudflareclient.com
+cloudfront.net
 cloudns.net
 cmems-du.eu
 cocalc.com
@@ -165,7 +167,6 @@ crowdstrike.com
 crunchbase.com
 crunchyroll.com
 csagroup.org
-cvedetails.com
 cvedetails.com
 cybersecurity-help.cz
 darkproject.eu
@@ -374,7 +375,6 @@ jtvnw.net
 keepgrowing.in
 keepsolid.com
 kinovod.pro
-klarna.com
 klarna.com
 klaviyo.com
 kmail-lists.com
@@ -789,7 +789,6 @@ whotracks.me
 wikidot.com
 windguru.cz
 windriver.com
-wise.com
 wise.com
 withgoogle.com
 wixmp.com
@@ -940,6 +939,7 @@ broccolionline.jp
 bsky.app
 buf.build
 buymeacoffee.com
+bytesroute.com
 cadence.com
 cambiumnetworks.com
 canon.com
@@ -979,6 +979,7 @@ cloud.com
 cloudflare-dns.com
 cloudflare-ech.com
 cloudflareclient.com
+cloudfront.net
 cloudns.net
 cmems-du.eu
 cocalc.com
@@ -998,7 +999,6 @@ crowdstrike.com
 crunchbase.com
 crunchyroll.com
 csagroup.org
-cvedetails.com
 cvedetails.com
 cybersecurity-help.cz
 darkproject.eu
@@ -1207,7 +1207,6 @@ jtvnw.net
 keepgrowing.in
 keepsolid.com
 kinovod.pro
-klarna.com
 klarna.com
 klaviyo.com
 kmail-lists.com
@@ -1622,7 +1621,6 @@ whotracks.me
 wikidot.com
 windguru.cz
 windriver.com
-wise.com
 wise.com
 withgoogle.com
 wixmp.com
