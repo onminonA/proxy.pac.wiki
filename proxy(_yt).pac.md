@@ -168,6 +168,7 @@ crunchbase.com
 crunchyroll.com
 csagroup.org
 cvedetails.com
+cvedetails.com
 cybersecurity-help.cz
 darkproject.eu
 darksidereviews.com
@@ -375,6 +376,7 @@ jtvnw.net
 keepgrowing.in
 keepsolid.com
 kinovod.pro
+klarna.com
 klarna.com
 klaviyo.com
 kmail-lists.com
@@ -790,6 +792,7 @@ wikidot.com
 windguru.cz
 windriver.com
 wise.com
+wise.com
 withgoogle.com
 wixmp.com
 wizard.samsungsemi.com
@@ -1000,6 +1003,7 @@ crunchbase.com
 crunchyroll.com
 csagroup.org
 cvedetails.com
+cvedetails.com
 cybersecurity-help.cz
 darkproject.eu
 darksidereviews.com
@@ -1207,6 +1211,7 @@ jtvnw.net
 keepgrowing.in
 keepsolid.com
 kinovod.pro
+klarna.com
 klarna.com
 klaviyo.com
 kmail-lists.com
@@ -1621,6 +1626,7 @@ whotracks.me
 wikidot.com
 windguru.cz
 windriver.com
+wise.com
 wise.com
 withgoogle.com
 wixmp.com
