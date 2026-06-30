@@ -37,6 +37,7 @@ airbrake.io
 aistudio.google.com
 ajax.aspnetcdn.com
 alberta.ca
+algolia.com
 alhurra.com
 alienwarearena.com
 all3dp.com
@@ -170,6 +171,7 @@ csagroup.org
 cvedetails.com
 cvedetails.com
 cybersecurity-help.cz
+daemon-tools.cc
 darkproject.eu
 darksidereviews.com
 data.microsoft.com
@@ -548,6 +550,7 @@ prss.microsoft.com
 psu.com
 ptc.com
 pump.fun
+pxl.to
 pypi.org
 pypistats.org
 qaweb.dev
@@ -872,6 +875,7 @@ airbrake.io
 aistudio.google.com
 ajax.aspnetcdn.com
 alberta.ca
+algolia.com
 alhurra.com
 alienwarearena.com
 all3dp.com
@@ -1005,6 +1009,7 @@ csagroup.org
 cvedetails.com
 cvedetails.com
 cybersecurity-help.cz
+daemon-tools.cc
 darkproject.eu
 darksidereviews.com
 data.microsoft.com
@@ -1383,6 +1388,7 @@ prss.microsoft.com
 psu.com
 ptc.com
 pump.fun
+pxl.to
 pypi.org
 pypistats.org
 qaweb.dev
