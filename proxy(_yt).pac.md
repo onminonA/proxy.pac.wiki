@@ -290,6 +290,7 @@ ggpht.com
 ghidra-sre.org
 ghostery.com
 github.com
+github.io
 githubassets.com
 githubcopilot.com
 githubstatus.com
@@ -1128,6 +1129,7 @@ ggpht.com
 ghidra-sre.org
 ghostery.com
 github.com
+github.io
 githubassets.com
 githubcopilot.com
 githubstatus.com
