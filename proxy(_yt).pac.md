@@ -12,6 +12,7 @@
 8chan.moe
 9to5linux.com
 aaplimg.com
+accounts.firefox.com
 accrescent.app
 activestate.com
 acurapartswarehouse.com
@@ -147,6 +148,7 @@ clickup.com
 cloud.com
 cloudflare-dns.com
 cloudflare-ech.com
+cloudflare.dev
 cloudflareclient.com
 cloudfront.net
 cloudns.net
@@ -168,7 +170,6 @@ crowdstrike.com
 crunchbase.com
 crunchyroll.com
 csagroup.org
-cvedetails.com
 cvedetails.com
 cybersecurity-help.cz
 daemon-tools.cc
@@ -379,7 +380,6 @@ jtvnw.net
 keepgrowing.in
 keepsolid.com
 kinovod.pro
-klarna.com
 klarna.com
 klaviyo.com
 kmail-lists.com
@@ -617,6 +617,7 @@ shadowz.fr
 shiksha.com
 shopee.co.id
 shopee.tw
+shouldianswer.net
 showtime.com
 siemens.com
 signal.art
@@ -726,6 +727,7 @@ tmdb.org
 tommy.com
 torrindex.net
 tox.chat
+toyota.com
 trae.ai
 tria.ge
 trionworlds.com
@@ -747,6 +749,7 @@ undress.cc
 unpkg.com
 unscreen.com
 unsplash.com
+unstoppabledomains.com
 upv.es
 v2fly.org
 vagrantcloud.com
@@ -763,6 +766,7 @@ veritas.com
 viber.com
 vimeocdn.com
 viperatech.com
+virustotal.com
 vmware.com
 volet.com
 vpngate.net
@@ -796,12 +800,12 @@ wikidot.com
 windguru.cz
 windriver.com
 wise.com
-wise.com
 withgoogle.com
 wixmp.com
 wizard.samsungsemi.com
 wk.cz
 wonderclub.com
+workers.dev
 workos.com
 wrs.com
 wunderground.com
@@ -851,6 +855,7 @@ Hosts added to the PAC file, in addition to the data from the [RKN](https://en.w
 8chan.moe
 9to5linux.com
 aaplimg.com
+accounts.firefox.com
 accrescent.app
 activestate.com
 acurapartswarehouse.com
@@ -986,6 +991,7 @@ clickup.com
 cloud.com
 cloudflare-dns.com
 cloudflare-ech.com
+cloudflare.dev
 cloudflareclient.com
 cloudfront.net
 cloudns.net
@@ -1007,7 +1013,6 @@ crowdstrike.com
 crunchbase.com
 crunchyroll.com
 csagroup.org
-cvedetails.com
 cvedetails.com
 cybersecurity-help.cz
 daemon-tools.cc
@@ -1218,7 +1223,6 @@ jtvnw.net
 keepgrowing.in
 keepsolid.com
 kinovod.pro
-klarna.com
 klarna.com
 klaviyo.com
 kmail-lists.com
@@ -1456,6 +1460,7 @@ shadowz.fr
 shiksha.com
 shopee.co.id
 shopee.tw
+shouldianswer.net
 showtime.com
 siemens.com
 signal.art
@@ -1565,6 +1570,7 @@ tmdb.org
 tommy.com
 torrindex.net
 tox.chat
+toyota.com
 trae.ai
 tria.ge
 trionworlds.com
@@ -1586,6 +1592,7 @@ undress.cc
 unpkg.com
 unscreen.com
 unsplash.com
+unstoppabledomains.com
 upv.es
 v2fly.org
 vagrantcloud.com
@@ -1602,6 +1609,7 @@ veritas.com
 viber.com
 vimeocdn.com
 viperatech.com
+virustotal.com
 vmware.com
 volet.com
 vpngate.net
@@ -1635,12 +1643,12 @@ wikidot.com
 windguru.cz
 windriver.com
 wise.com
-wise.com
 withgoogle.com
 wixmp.com
 wizard.samsungsemi.com
 wk.cz
 wonderclub.com
+workers.dev
 workos.com
 wrs.com
 wunderground.com
