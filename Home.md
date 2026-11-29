@@ -8,7 +8,7 @@
 
 Должен быть установлен локальный прокcи (127.0.0.1 порт 1080).
 
-* **"Настройки"** -> **"Основные"** -> прокрутить вниз до **"Настройки сети"** -> **"Настроить"** -> выбрать параметр **"URL автоматической настройки прокси"** -> вставить URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_yt.pac (с проксированием видеопотока YouTube) или https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac -> **"OK"**.
+* **"Настройки"** -> пункт **"Приватность и защита"** -> прокрутить вниз до **"Безопасность подключения и ПО"** -> **"Настройки прокси"** -> выбрать параметр **"URL автоматической настройки прокси"** -> вставить URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_yt.pac (с проксированием видеопотока YouTube) или https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac -> **"OK"**.
 
 <br>
 
@@ -97,7 +97,7 @@
 
 Need installed local proxy (127.0.0.1 port 1080).
 
-* **"Settings"** -> **"General"** -> scroll down to **"Network Settings"** -> **"Settings"** -> choose the parameter **"Automatic proxy configuration URL"** -> paste URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_yt.pac (for proxying the YouTube video stream) or https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac -> **"OK"**.
+* **"Settings"** -> **"Privacy and security"** section -> scroll down to **"Connection and software security"** -> **"Proxy settings"** -> choose the parameter **"Automatic proxy configuration URL"** -> paste URL: https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy_yt.pac (for proxying the YouTube video stream) or https://raw.githubusercontent.com/onminonA/proxy.pac/main/proxy.pac -> **"OK"**.
 
 <br>
 
