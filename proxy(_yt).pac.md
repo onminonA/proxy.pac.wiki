@@ -122,6 +122,7 @@ cdnbunny.org
 cdnjs.cloudflare.com
 cdromance.org
 census.gov
+censys.io
 certifytheweb.com
 cesium.com
 cfapi.net
@@ -146,9 +147,9 @@ claude.com
 clevelandclinic.org
 clickup.com
 cloud.com
+cloudflare.dev
 cloudflare-dns.com
 cloudflare-ech.com
-cloudflare.dev
 cloudflareclient.com
 cloudfront.net
 cloudns.net
@@ -164,6 +165,7 @@ conversations.im
 copernicus.eu
 copilot.microsoft.com
 corsair.com
+coursera.com
 cpu-monkey.com
 crl.sectigo.com
 crowdstrike.com
@@ -252,9 +254,11 @@ fastflux.ai
 fastmail.com
 fastspring.com
 faz.net
+fedex.com
 fiercepc.co.uk
 filehippo.com
 findagrave.com
+fireworks.ai
 flexpool.io
 flourish.studio
 fls.guru
@@ -303,6 +307,7 @@ gmv.com
 google.dev
 googleadservices.com
 googleapis.com
+googlesyndication.com
 googleusercontent.com
 gost.run
 gov.ua
@@ -444,6 +449,7 @@ microchip.com
 mikrocontroller.net
 militarnyi.com
 mint.com
+mistral.ai
 mmozg.net
 modernhorrors.com
 moneypuck.com
@@ -460,6 +466,7 @@ musical.ly
 mxlinux.org
 myfonts.com
 myprepaidcenter.com
+nab.com.au
 nba.com
 ndi.tv
 nel.cloudflare.com
@@ -504,6 +511,7 @@ openai.com
 openculture.com
 openh264.org
 openstreetmap.org
+opentext.com
 opentrackers.org
 oracle.com
 oraclecloud.com
@@ -520,12 +528,14 @@ parsec.app
 parts-express.com
 pathofdiablo.com
 patreon.com
+patreonusercontent.com
 pcbway.com
 pcgamesn.com
 pcmag.com
 pcspecialist.co.uk
 pdfexpert.com
 pdq.com
+pencil.dev
 penguinrandomhouse.com
 pepephone.com
 perforce.com
@@ -577,6 +587,7 @@ redis.io
 refinitiv.com
 reka.ai
 remove.bg
+replicate.com
 resourcematters.org
 resp.app
 revenuecat.com
@@ -673,6 +684,7 @@ svg.com
 swagger.io
 syncfusion.com
 synoforum.com
+synopsys.com
 sysdig.com
 systemtek.co.uk
 t.me
@@ -724,6 +736,7 @@ tiktokv.us
 tiktokw.us
 timberland.com
 tmdb.org
+together.ai
 tommy.com
 torrindex.net
 tox.chat
@@ -812,6 +825,7 @@ wrs.com
 wunderground.com
 x.ai
 xbox.com
+xdaforums.com
 xerox.com
 xfantazy.com
 xmg.gg
@@ -966,6 +980,7 @@ cdnbunny.org
 cdnjs.cloudflare.com
 cdromance.org
 census.gov
+censys.io
 certifytheweb.com
 cesium.com
 cfapi.net
@@ -990,9 +1005,9 @@ claude.com
 clevelandclinic.org
 clickup.com
 cloud.com
+cloudflare.dev
 cloudflare-dns.com
 cloudflare-ech.com
-cloudflare.dev
 cloudflareclient.com
 cloudfront.net
 cloudns.net
@@ -1008,6 +1023,7 @@ conversations.im
 copernicus.eu
 copilot.microsoft.com
 corsair.com
+coursera.com
 cpu-monkey.com
 crl.sectigo.com
 crowdstrike.com
@@ -1096,9 +1112,11 @@ fastflux.ai
 fastmail.com
 fastspring.com
 faz.net
+fedex.com
 fiercepc.co.uk
 filehippo.com
 findagrave.com
+fireworks.ai
 flexpool.io
 flourish.studio
 fls.guru
@@ -1147,6 +1165,7 @@ gmv.com
 google.dev
 googleadservices.com
 googleapis.com
+googlesyndication.com
 googleusercontent.com
 gost.run
 gov.ua
@@ -1288,6 +1307,7 @@ microchip.com
 mikrocontroller.net
 militarnyi.com
 mint.com
+mistral.ai
 mmozg.net
 modernhorrors.com
 moneypuck.com
@@ -1304,6 +1324,7 @@ musical.ly
 mxlinux.org
 myfonts.com
 myprepaidcenter.com
+nab.com.au
 nba.com
 ndi.tv
 nel.cloudflare.com
@@ -1348,6 +1369,7 @@ openai.com
 openculture.com
 openh264.org
 openstreetmap.org
+opentext.com
 opentrackers.org
 oracle.com
 oraclecloud.com
@@ -1364,12 +1386,14 @@ parsec.app
 parts-express.com
 pathofdiablo.com
 patreon.com
+patreonusercontent.com
 pcbway.com
 pcgamesn.com
 pcmag.com
 pcspecialist.co.uk
 pdfexpert.com
 pdq.com
+pencil.dev
 penguinrandomhouse.com
 pepephone.com
 perforce.com
@@ -1421,6 +1445,7 @@ redis.io
 refinitiv.com
 reka.ai
 remove.bg
+replicate.com
 resourcematters.org
 resp.app
 revenuecat.com
@@ -1517,6 +1542,7 @@ svg.com
 swagger.io
 syncfusion.com
 synoforum.com
+synopsys.com
 sysdig.com
 systemtek.co.uk
 t.me
@@ -1568,6 +1594,7 @@ tiktokv.us
 tiktokw.us
 timberland.com
 tmdb.org
+together.ai
 tommy.com
 torrindex.net
 tox.chat
@@ -1656,6 +1683,7 @@ wrs.com
 wunderground.com
 x.ai
 xbox.com
+xdaforums.com
 xerox.com
 xfantazy.com
 xmg.gg
